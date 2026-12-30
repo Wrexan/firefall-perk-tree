@@ -28,10 +28,9 @@ jobs:
       - run: npm ci
       - run: npm run build
 
-      - uses: actions/configure-pages@v5
-        with:
-          # enables Pages (source: GitHub Actions) on the first run if it is not set yet
-          enablement: true
+      # No configure-pages step: the app uses a relative Vite base and no
+      # configure-pages outputs. Pages must be enabled once by hand:
+      # repository Settings → Pages → Build and deployment → Source: GitHub Actions.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
