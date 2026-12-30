@@ -153,6 +153,7 @@ function buildTree() {
     const info = SECTION_LABELS[sec];
     const label = document.createElement('div');
     label.className = 'sec-label';
+    label.dataset.sec = sec;
     label.style.top = `${info.y}px`;
     const span = document.createElement('span');
     span.textContent = t(info.key);
@@ -174,6 +175,9 @@ function buildTree() {
       img.src = asset(`icons/perks/${p.id}-${st}.png`);
       img.alt = '';
       img.draggable = false;
+      img.decoding = 'async';
+      // only the idle state loads eagerly — hover/selected states on demand
+      if (st !== 'out') img.loading = 'lazy';
       b.appendChild(img);
     }
     b.addEventListener('pointerenter', (e) => queueTooltip(p, e.pointerType === 'touch', e.clientY));
@@ -605,15 +609,15 @@ async function copy(text: string, okMessage: string) {
 
 /* ---------------------------------------------------------------- actions */
 
-/** BBCode list of the selected perks (the old copyPSD button) */
-function forumList(): string {
-  let out = '';
+/** Perk list as Discord markdown — one line per perk, ready to paste */
+function discordList(): string {
+  const out: string[] = [];
   for (const id of state.slots) {
     if (id === null) continue;
     const txt = perkText(id);
-    out += `[COLOR=#ffd190]${txt.title}:[/COLOR] \n${txt.desc}\n`;
+    out.push(`**${txt.title}** — ${txt.desc}`);
   }
-  return out;
+  return out.join('\n');
 }
 
 function applyCode(code: string) {
@@ -742,7 +746,7 @@ function init() {
     ),
   );
   $('btnCopyPsd').addEventListener('click', () => {
-    const list = forumList();
+    const list = discordList();
     if (!list) {
       toast(t('toast.noPerks'));
       return;
@@ -785,3 +789,6 @@ function init() {
 }
 
 init();
+// the first frame is rendered — reveal the app (index.html keeps #wrap hidden
+// until body.ready so a slow load shows only the background, never raw text)
+document.body.classList.add('ready');

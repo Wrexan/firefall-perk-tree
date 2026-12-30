@@ -22,7 +22,7 @@ short code or link.
     in the class panel.
 - **Build code** — 20 hex digits, one byte per slot (`FF` = empty). Paste and
   press Enter, or open `?<code>` in the address bar. Copy link, copy code, or
-  copy a BBCode perk list for forums.
+  copy the perk list as Discord markdown (`**Name** — description` per line).
 - **Tooltips** on hover (title, cost, description, requirement) and a help panel.
 - **Six languages** — English (default), Ukrainian, German, Spanish, Italian,
   Russian — switcher in the top bar, the choice is remembered, `?lang=de` also
@@ -127,6 +127,10 @@ python3 tools/extract_assets.py      # icons (needs SPRITES_DIR)
 
 ## Notes
 
+- No flash of unstyled content: `index.html` carries a tiny inline style that
+  paints the real dark background and keeps `#wrap` hidden until `main.ts` has
+  rendered the first frame (`body.ready`), so a slow load shows only the
+  background, never raw text on white.
 - Drag-scrolling the tree listens to `pointermove` / `pointerup` on `window`
   instead of using `setPointerCapture` — with pointer capture the `click` after
   `pointerup` goes to the container and perk clicks stop working; a click that

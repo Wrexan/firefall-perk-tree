@@ -124,7 +124,7 @@ body {
 
 .tab-btn {
   font: inherit;
-  font-size: 11.5px;
+  font-size: 12px;
   letter-spacing: 1px;
   text-transform: uppercase;
   color: var(--muted);
@@ -157,7 +157,7 @@ body {
   align-items: center;
   gap: 4px;
   font: inherit;
-  font-size: 11.5px;
+  font-size: 12px;
   letter-spacing: 1px;
   color: var(--muted);
   background: rgba(14, 22, 29, 0.85);
@@ -258,13 +258,32 @@ body {
   color: #8fa7b6;
 }
 
+/* grade colours taken from the original SWF section rules:
+   basic green, intermediate yellow, advanced periwinkle, master orange,
+   achievement grey — basic keeps the existing green bar */
+.sec-label[data-sec='inter'] {
+  --sc: #ffff66;
+}
+
+.sec-label[data-sec='adv'] {
+  --sc: #9999ff;
+}
+
+.sec-label[data-sec='master'] {
+  --sc: #ff9900;
+}
+
+.sec-label[data-sec='ach'] {
+  --sc: #cccccc;
+}
+
 .sec-label::before {
   content: '';
   width: 5px;
   height: 13px;
-  background: var(--green);
-  opacity: 0.8;
-  box-shadow: 0 0 8px rgba(125, 255, 90, 0.6);
+  background: var(--sc, var(--green));
+  opacity: 0.85;
+  box-shadow: 0 0 8px var(--sc, rgba(125, 255, 90, 0.6));
 }
 
 .sec-label::after {
@@ -559,7 +578,7 @@ body {
 
 .compat-empty {
   font: inherit;
-  font-size: 11.5px;
+  font-size: 12px;
   color: #5e7889;
   background: rgba(14, 22, 29, 0.6);
   border: 1px dashed #2c4252;
@@ -804,7 +823,6 @@ body {
   top: 778px;
   width: 152px;
   height: 26px;
-  font-size: 10.5px;
 }
 
 .code-wrap {
@@ -846,7 +864,6 @@ body {
   top: 778px;
   width: 152px;
   height: 26px;
-  font-size: 10.5px;
 }
 
 .btn-apply {
@@ -854,7 +871,6 @@ body {
   top: 700px;
   width: 234px;
   height: 26px;
-  font-size: 11px;
 }
 
 /* ---------------------------------------------------------------- tooltip */
@@ -979,7 +995,7 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 2px;
-  width: 84px;
+  width: 92px;
   padding: 4px 2px;
   background: rgba(14, 22, 29, 0.7);
   border: 1px solid #23343f;
@@ -987,8 +1003,8 @@ body {
   cursor: pointer;
   color: var(--tan);
   font-family: inherit;
-  font-size: 9px;
-  letter-spacing: 0.6px;
+  font-size: 12px;
+  letter-spacing: 0.4px;
   font-weight: 600;
 }
 
@@ -1215,7 +1231,7 @@ body {
   }
 
   .tab-btn {
-    font-size: 10.5px;
+    font-size: 12px;
     padding: 4px 7px;
   }
 
@@ -1279,7 +1295,7 @@ body {
 
   .m-seg-btn {
     font: inherit;
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 1.4px;
     text-transform: uppercase;
     color: #7f97a8;
@@ -1416,7 +1432,7 @@ body {
   }
 
   .compat-empty {
-    font-size: 10.5px;
+    font-size: 12px;
     padding: 9px 8px;
   }
 
@@ -1466,7 +1482,7 @@ body {
 
   /* buttons: Reset / Apply above the code, copy actions below */
   .btn {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .act-row {
