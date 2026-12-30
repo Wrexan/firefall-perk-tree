@@ -40,6 +40,9 @@ FRAME_IDS = {
 # Padlock glyph bounds inside the 129x96 sprite frame (px)
 LOCK_BOX = (38, 10, 88, 81)
 
+# Colour of the "class locked" battleframe icon tint
+LOCK_TINT = (255, 96, 78)
+
 # Grid geometry of the 80x80 perk icons (emblem sits outside the 34px circle)
 ICON_CENTER = 39.5
 ICON_RING_INNER = 31.5
@@ -56,6 +59,15 @@ def sprite_dir(char_id: int) -> str:
 def copy(src, dst):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     shutil.copyfile(src, dst)
+
+
+def tint_icon(src_path: str, dst_path: str, rgb) -> None:
+    """Recolour a light icon to one hue, keeping its luminance."""
+    a = np.array(Image.open(src_path).convert("RGBA")).astype(np.float32)
+    lum = a[..., 0] * 0.299 + a[..., 1] * 0.587 + a[..., 2] * 0.114
+    k = (0.35 + 0.75 * lum / 255.0)[..., None]
+    a[..., :3] = np.clip(np.array(rgb, dtype=np.float32) * k, 0, 255)
+    Image.fromarray(a.astype("uint8")).save(dst_path)
 
 
 def dilate(mask: np.ndarray, steps: int) -> np.ndarray:
@@ -123,6 +135,12 @@ def main() -> int:
                 im = im.crop((2, 2, 66, 66))
             im.save(os.path.join(fdir, f"{num}{suffix}.png"))
     print("frames:", len(FRAME_IDS) * 2, "png")
+
+    # 3b. "class locked" tint of the battleframe icons — used by the mobile
+    #     header chip so restriction and lock states read differently.
+    for num in FRAME_IDS:
+        tint_icon(os.path.join(fdir, f"{num}.png"), os.path.join(fdir, f"{num}-locked.png"), LOCK_TINT)
+    print("frames (locked tint):", len(FRAME_IDS), "png")
 
     # 4. Padlock button: crop the glyph out of the 129x96 sprite frame
     zdir = sprite_dir(1194)

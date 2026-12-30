@@ -29,8 +29,15 @@ short code or link.
   works.
 - Drag-to-scroll, wheel and touch scrolling; the 976×840 layout scales to the
   window.
+- **Phones (≤760 px)** get their own layout: a sticky top bar, the tree scaled
+  to the screen width, and two tabs at the bottom — *Perks* (the tree) and
+  *Build* (the whole side panel). Tap a perk to add it, long-press for its card;
+  the build's class shows in the top bar — gold ring = restriction, red = class
+  lock.
 
 ![Class picker](docs/screenshot-classes.png)
+
+<img src="docs/screenshot-mobile.png" width="300" alt="Phone layout">
 
 ## Tech stack
 
@@ -39,7 +46,7 @@ Plain **TypeScript + Vite**, no framework, no runtime dependencies.
 | | |
 | --- | --- |
 | Build | Vite 6, TypeScript 5.6 (`tsc --noEmit` + `vite build`) |
-| Output | `dist/` — ~100 kB JS + ~14 kB CSS (gzip ~26 + 4 kB) plus static icons and fonts |
+| Output | `dist/` — ~160 kB JS + ~19 kB CSS (gzip ~42 + 5 kB) plus static icons and fonts |
 | Data | `src/data/perks.json` (structure) and `src/i18n/perks/*.json` (texts) |
 
 ## Getting started
@@ -97,7 +104,7 @@ docs/                    README screenshots
   from the **Firefall Archive Wiki** (`firefall-archive.fandom.com/wiki/Perk`,
   patch v1.2.1843).
 - `tools/build_data.py` merges `tools/source/` + `tools/*_texts.py` and writes
-  `src/data/perks.json` and `src/i18n/perks/{en,ru,uk}.json`.
+  `src/data/perks.json` and `src/i18n/perks/{de,en,es,it,ru,uk}.json`.
 - The `num` stored in the build code equals the slot id (0…104, `FF` = empty).
 - `tools/extract_assets.py` regenerates the icon set (three states per perk,
   battleframe icons, padlock) from a sprite dump — only needed when changing
@@ -124,7 +131,10 @@ python3 tools/extract_assets.py      # icons (needs SPRITES_DIR)
   instead of using `setPointerCapture` — with pointer capture the `click` after
   `pointerup` goes to the container and perk clicks stop working; a click that
   arrives within 150 ms after a drag is suppressed.
-- Everything renders into a fixed 976×840 stage that is scaled to the viewport.
+- Desktop renders into a fixed 976×840 stage scaled to the viewport. Below
+  760 px a media query drops the stage and the page becomes a normal vertical
+  layout: the tree is zoomed to the screen width, the side panel turns into the
+  *Build* tab, and `state` is shared between both tabs (no separate renderer).
 
 ## License
 

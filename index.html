@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Firefall Perk Calculator</title>
     <meta name="description" content="Firefall perk calculator — plan a build of 10 perks within 21 points, check class restrictions and share the build code" />
   </head>
@@ -15,6 +15,10 @@
           <div class="count" id="perkCount" data-i18n-title="count.title">0/10</div>
           <div class="points-head" data-i18n-title="points.title">
             <span data-i18n="pointsLabel">Points:</span> <b id="pointsUsed">0</b><span id="pointsMax">/21</span>
+          </div>
+          <!-- mobile only: class of the build (restriction / lock) -->
+          <div class="mh-class" id="mhClass" aria-hidden="true">
+            <img id="mhClassIcon" alt="" draggable="false" />
           </div>
           <nav class="top-actions">
             <button class="tab-btn active" id="tabOverview" type="button" data-i18n="tabs.overview">Overview</button>
@@ -34,8 +38,14 @@
           <div class="tree-content" id="treeContent"></div>
         </section>
 
-        <!-- Right panel -->
+        <!-- Right panel (mobile: the "Build" tab) -->
         <aside class="side">
+          <!-- mobile only: switch between the selected list and the requirements -->
+          <div class="m-seg" id="mSeg">
+            <button class="m-seg-btn active" type="button" data-seg="overview" data-i18n="tabs.overview">Overview</button>
+            <button class="m-seg-btn" type="button" data-seg="req" data-i18n="tabs.req">Requirements</button>
+          </div>
+
           <section class="overview" id="overview" aria-label="Selected perks"></section>
 
           <section class="req-panel" id="reqPanel" hidden aria-label="Requirements"></section>
@@ -46,9 +56,11 @@
             <span class="lbl lbl-block" data-i18n="labels.block">Lock</span>
           </div>
 
-          <section class="compat-row" id="compatRow" aria-label="Compatible classes"></section>
-          <section class="classes" id="classes" aria-label="Main class"></section>
-          <button class="lock-btn" id="lockBtn" type="button"></button>
+          <div class="class-row" id="classRow">
+            <section class="compat-row" id="compatRow" aria-label="Compatible classes"></section>
+            <section class="classes" id="classes" aria-label="Main class"></section>
+            <button class="lock-btn" id="lockBtn" type="button"></button>
+          </div>
 
           <section class="points" id="points">
             <div class="points-line">
@@ -61,56 +73,73 @@
 
           <section class="slots" id="slots" aria-label="Selected perks"></section>
 
-          <button
-            class="btn btn-link"
-            id="btnCopyLink"
-            type="button"
-            data-i18n="btn.copylink"
-            data-i18n-title="btn.copylink.title"
-          >
-            Copy link
-          </button>
-          <button
-            class="btn btn-respec"
-            id="btnRespec"
-            type="button"
-            data-i18n="btn.respec"
-            data-i18n-title="btn.respec.title"
-          >
-            Reset
-          </button>
+          <!-- actions around the code field: Reset / Apply above, copy actions below -->
+          <div class="act-row act-top">
+            <button
+              class="btn btn-respec"
+              id="btnRespec"
+              type="button"
+              data-i18n="btn.respec"
+              data-i18n-title="btn.respec.title"
+            >
+              Reset
+            </button>
+            <button
+              class="btn btn-apply"
+              id="btnApply"
+              type="button"
+              data-i18n="btn.apply"
+              data-i18n-title="btn.apply.title"
+            >
+              Apply
+            </button>
+          </div>
 
           <div class="code-wrap">
             <input class="code-input" id="codeInput" maxlength="20" spellcheck="false" autocomplete="off" />
           </div>
-          <button
-            class="btn btn-copy"
-            id="btnCopyCode"
-            type="button"
-            data-i18n="btn.copy"
-            data-i18n-title="btn.copy.title"
-          >
-            Copy
-          </button>
-          <button
-            class="btn btn-apply"
-            id="btnApply"
-            type="button"
-            data-i18n="btn.apply"
-            data-i18n-title="btn.apply.title"
-          >
-            Apply
-          </button>
-          <button
-            class="btn btn-copypsd"
-            id="btnCopyPsd"
-            type="button"
-            data-i18n="btn.bb"
-            data-i18n-title="btn.bb.title"
-          >
-            BB-code
-          </button>
+
+          <div class="act-row act-bottom">
+            <button
+              class="btn btn-copy"
+              id="btnCopyCode"
+              type="button"
+              data-i18n="btn.copy"
+              data-i18n-title="btn.copy.title"
+            >
+              Copy
+            </button>
+            <button
+              class="btn btn-copypsd"
+              id="btnCopyPsd"
+              type="button"
+              data-i18n="btn.bb"
+              data-i18n-title="btn.bb.title"
+            >
+              BB-code
+            </button>
+            <button
+              class="btn btn-link"
+              id="btnCopyLink"
+              type="button"
+              data-i18n="btn.copylink"
+              data-i18n-title="btn.copylink.title"
+            >
+              Copy link
+            </button>
+          </div>
         </aside>
+
+        <!-- mobile only: tab bar -->
+        <nav class="m-tabbar" id="mTabbar">
+          <button class="m-tab active" id="mTabTree" type="button">
+            <span data-i18n="mtab.perks">Perks</span>
+          </button>
+          <button class="m-tab" id="mTabBuild" type="button">
+            <span data-i18n="mtab.build">Build</span>
+            <span class="m-tab-badge" id="mTabBadge">0/10</span>
+          </button>
+        </nav>
 
         <!-- Popups -->
         <div class="tooltip" id="tooltip" hidden></div>

@@ -667,19 +667,19 @@ body {
 
 .slots {
   position: absolute;
-  left: 56px;
-  top: 570px;
-  width: 372px;
+  left: 86px;
+  top: 566px;
+  width: 322px;
   display: grid;
-  grid-template-columns: repeat(5, 68px);
-  grid-auto-rows: 68px;
+  grid-template-columns: repeat(5, 58px);
+  grid-auto-rows: 58px;
   gap: 8px;
 }
 
 .slot {
   position: relative;
-  width: 68px;
-  height: 68px;
+  width: 58px;
+  height: 58px;
   padding: 0;
   border: 0;
   background: none;
@@ -695,9 +695,39 @@ body {
 }
 
 .slot.filled img {
-  width: 68px;
-  height: 68px;
+  width: 58px;
+  height: 58px;
   display: block;
+}
+
+/* a slot lit up from the overview list */
+.slot.hl {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+  box-shadow: 0 0 16px rgba(125, 255, 90, 0.55);
+}
+
+.ov-row.hl {
+  background: rgba(125, 255, 90, 0.08);
+  border-left-color: var(--green);
+}
+
+/* the row picked in the list opens to the full description; the remaining
+   rows keep their height and the list scrolls inside the panel if needed */
+.ov-row.hl .ov-text {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+
+.overview.expanded .ov-rows {
+  display: block;
+  overflow-y: auto;
+}
+
+.overview.expanded .ov-row {
+  flex: 1 0 auto;
+  height: auto;
 }
 
 .slot.filled:hover img {
@@ -749,16 +779,16 @@ body {
 }
 
 .btn-link {
-  left: 6px;
-  top: 728px;
-  width: 365px;
+  left: 326px;
+  top: 778px;
+  width: 152px;
   height: 26px;
 }
 
 .btn-respec {
-  left: 382px;
-  top: 728px;
-  width: 100px;
+  left: 6px;
+  top: 700px;
+  width: 230px;
   height: 26px;
   color: #ff9c8a;
   border-color: #5a3a36;
@@ -770,18 +800,18 @@ body {
 }
 
 .btn-copypsd {
-  left: 382px;
-  top: 376px;
-  width: 100px;
-  height: 24px;
+  left: 166px;
+  top: 778px;
+  width: 152px;
+  height: 26px;
   font-size: 10.5px;
 }
 
 .code-wrap {
   position: absolute;
   left: 6px;
-  top: 762px;
-  width: 365px;
+  top: 730px;
+  width: 476px;
   height: 42px;
 }
 
@@ -812,19 +842,19 @@ body {
 }
 
 .btn-copy {
-  left: 382px;
-  top: 762px;
-  width: 100px;
-  height: 19px;
+  left: 6px;
+  top: 778px;
+  width: 152px;
+  height: 26px;
   font-size: 10.5px;
 }
 
 .btn-apply {
-  left: 382px;
-  top: 783px;
-  width: 100px;
-  height: 19px;
-  font-size: 10.5px;
+  left: 242px;
+  top: 700px;
+  width: 234px;
+  height: 26px;
+  font-size: 11px;
 }
 
 /* ---------------------------------------------------------------- tooltip */
@@ -1067,4 +1097,534 @@ body {
 .compat-none {
   color: #2f424e;
   font-size: 14px;
+}
+
+/* ------------------------------------------------------------ phone layout */
+/* The 976×840 stage is a desktop design. Up to 760 px the page becomes a
+   normal vertical app: a sticky top bar, the perk tree (scaled to the screen
+   width) on the first tab, and the build panel on the second one. */
+
+.m-seg,
+.m-tabbar,
+.mh-class {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  html,
+  body {
+    height: auto;
+    min-height: 100%;
+  }
+
+  body {
+    display: block;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background: var(--bg);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  #wrap {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .stage {
+    position: static;
+    width: 100%;
+    height: auto;
+    min-height: 100dvh;
+    transform: none !important;
+    overflow: visible;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stage::before {
+    display: none;
+  }
+
+  /* --- top bar ---------------------------------------------------------- */
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    height: 46px;
+    gap: 8px;
+    padding: 0 10px;
+    z-index: 70;
+  }
+
+  .brand {
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+
+  .count {
+    min-width: 0;
+  }
+
+  .points-head span[data-i18n='pointsLabel'] {
+    display: none;
+  }
+
+  /* class of the build: gold ring = restriction, red ring = class lock */
+  .mh-class {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    visibility: hidden;
+  }
+
+  .mh-class.on {
+    visibility: visible;
+  }
+
+  .mh-class.restrict {
+    border-color: rgba(217, 201, 155, 0.8);
+    background: rgba(217, 201, 155, 0.08);
+  }
+
+  .mh-class.locked {
+    border-color: #ff5a46;
+    background: rgba(255, 90, 70, 0.14);
+    box-shadow: 0 0 8px rgba(255, 90, 70, 0.35);
+  }
+
+  .mh-class img {
+    width: 20px;
+    height: 20px;
+    display: block;
+  }
+
+  .top-actions {
+    gap: 4px;
+  }
+
+  /* the panel tabs move into the Build tab as a segmented control */
+  .top-actions #tabOverview,
+  .top-actions #tabReq {
+    display: none;
+  }
+
+  .tab-btn {
+    font-size: 10.5px;
+    padding: 4px 7px;
+  }
+
+  .lang-btn {
+    padding: 4px 7px;
+  }
+
+  /* --- tree ------------------------------------------------------------- */
+
+  .tree {
+    position: static;
+    width: 100%;
+    height: auto;
+    /* leave room for the fixed tab bar under the last row */
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    overflow: visible;
+    border-right: 0;
+    border-bottom: 1px solid #14212a;
+    cursor: default;
+  }
+
+  .stage[data-mtab='build'] .tree {
+    display: none;
+  }
+
+  .tree-content {
+    transform-origin: top left;
+  }
+
+  /* --- build tab -------------------------------------------------------- */
+
+  .side {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 8px 12px calc(72px + env(safe-area-inset-bottom, 0px));
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .stage[data-mtab='build'] .side {
+    display: flex;
+  }
+
+  .side > *,
+  .class-row > *,
+  .code-row > * {
+    position: static;
+    left: auto;
+    top: auto;
+    width: 100%;
+    height: auto;
+  }
+
+  .m-seg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+  }
+
+  .m-seg-btn {
+    font: inherit;
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #7f97a8;
+    background: rgba(14, 22, 29, 0.85);
+    border: 1px solid #253845;
+    border-radius: 3px;
+    padding: 10px 6px;
+    cursor: pointer;
+  }
+
+  .m-seg-btn.active {
+    color: #fff;
+    border-color: #5d86a0;
+    background: linear-gradient(180deg, #16242f, #0c151c);
+  }
+
+  /* selected perks list */
+  .overview {
+    display: block;
+    overflow: visible;
+  }
+
+  .ov-rows {
+    display: block;
+  }
+
+  .panel-head {
+    padding: 4px 4px 4px 2px;
+    font-size: 10px;
+  }
+
+  .ov-row {
+    flex: none;
+    height: auto;
+    padding: 5px 2px;
+    border-bottom: 1px solid rgba(35, 52, 63, 0.35);
+  }
+
+  /* empty rows are redundant on the phone — the 10 slots show them anyway */
+  .ov-row.empty {
+    display: none;
+  }
+
+  .ov-row:last-child {
+    border-bottom: 0;
+  }
+
+  .ov-num {
+    font-size: 12px;
+  }
+
+  .ov-text {
+    -webkit-line-clamp: 2;
+    line-height: 1.3;
+    font-size: 14px;
+  }
+
+  /* requirements panel */
+  .req-panel {
+    padding: 4px 2px;
+    background: none;
+    border: 0;
+    box-shadow: none;
+    z-index: auto;
+  }
+
+  .req-row {
+    height: auto;
+    padding: 7px 4px;
+  }
+
+  /* compatibility / restrictions / class lock */
+  .labels-row {
+    border-top: 1px solid #223541;
+    padding-top: 8px;
+    display: grid;
+    grid-template-columns: 1.1fr 1.5fr 1fr;
+    gap: 4px;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .labels-row .lbl {
+    position: static;
+    width: auto;
+    text-align: center;
+    line-height: 1.25;
+  }
+
+  .class-row {
+    display: grid;
+    grid-template-columns: 1.1fr 1.5fr 1fr;
+    align-items: center;
+    gap: 4px;
+    min-height: 64px;
+  }
+
+  .compat-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    min-height: 48px;
+  }
+
+  .classes {
+    justify-content: center;
+    min-height: 48px;
+  }
+
+  .badge-main {
+    flex-direction: column;
+    gap: 2px;
+    padding: 4px;
+    text-align: center;
+    font-size: 10px;
+  }
+
+  .badge-main img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .badge-mini {
+    width: 32px;
+    height: 40px;
+  }
+
+  .badge-mini img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .compat-none {
+    font-size: 14px;
+  }
+
+  .compat-empty {
+    font-size: 10.5px;
+    padding: 9px 8px;
+  }
+
+  .lock-btn {
+    width: 100%;
+    height: 64px;
+    background-size: auto 42px;
+  }
+
+  /* points */
+  .points {
+    padding-top: 2px;
+  }
+
+  .meter {
+    gap: 3px;
+  }
+
+  .meter .cell {
+    height: 14px;
+  }
+
+  /* 10 slots: 5 per row, squares that follow the screen width */
+  /* selected perk icons: ~35 % smaller than the original 68 px */
+  .slots {
+    grid-template-columns: repeat(5, 44px);
+    grid-auto-rows: 44px;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .slot {
+    width: 44px;
+    height: 44px;
+  }
+
+  .slot.filled img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .slot-cost {
+    min-width: 13px;
+    font-size: 9px;
+    line-height: 12px;
+  }
+
+  /* buttons: Reset / Apply above the code, copy actions below */
+  .btn {
+    font-size: 11px;
+  }
+
+  .act-row {
+    display: grid;
+    gap: 6px;
+  }
+
+  .act-top {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .act-bottom {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .act-row .btn {
+    position: static;
+    width: auto;
+    height: 36px;
+  }
+
+  .code-wrap {
+    width: 100%;
+    height: 42px;
+  }
+
+  .code-input {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  /* --- tab bar ---------------------------------------------------------- */
+
+  .m-tabbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: rgba(8, 13, 18, 0.97);
+    border-top: 1px solid #22343f;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    z-index: 80;
+  }
+
+  .m-tab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 56px;
+    font: inherit;
+    font-size: 12px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #6f8696;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .m-tab.active {
+    color: #fff;
+    background: linear-gradient(180deg, rgba(22, 36, 47, 0.9), rgba(12, 21, 28, 0.9));
+    box-shadow: inset 0 2px 0 var(--green);
+  }
+
+  .m-tab-badge {
+    font-size: 10px;
+    letter-spacing: 0.6px;
+    color: var(--gold);
+    padding: 1px 5px;
+    border: 1px solid #3a4f5e;
+    border-radius: 8px;
+    background: rgba(10, 17, 22, 0.9);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* --- popups ----------------------------------------------------------- */
+
+  .tooltip {
+    position: fixed;
+    left: 8px;
+    right: 8px;
+    width: auto;
+    z-index: 130;
+    font-size: 13.5px;
+  }
+
+  /* the card always opens on the free half of the screen: the opposite side
+     from the pressed perk (bottom / top set from main.ts) */
+  .tooltip.bottom {
+    bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .tooltip.top {
+    top: calc(54px + env(safe-area-inset-top, 0px));
+    bottom: auto;
+  }
+
+  .tt-title {
+    font-size: 15px;
+  }
+
+  .tt-cost {
+    font-size: 17px;
+  }
+
+  .tt-desc {
+    font-size: 13.5px;
+    line-height: 1.4;
+  }
+
+  .tt-foot {
+    font-size: 12px;
+  }
+
+  .tooltip::after {
+    display: none;
+  }
+
+  .class-picker {
+    position: fixed;
+    inset: 0;
+    width: auto;
+    overflow-y: auto;
+    padding: 12px 10px 24px;
+    z-index: 100;
+  }
+
+  .cp-item {
+    width: 23vw;
+    max-width: 92px;
+  }
+
+  .help-modal {
+    position: fixed;
+  }
+
+  .help-window {
+    left: 8px;
+    right: 8px;
+    top: 8px;
+    bottom: 8px;
+    width: auto;
+    transform: none;
+    max-height: none;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+    white-space: normal;
+    text-align: center;
+    width: max-content;
+    max-width: calc(100vw - 24px);
+    z-index: 140;
+  }
 }

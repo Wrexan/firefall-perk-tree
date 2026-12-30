@@ -10,6 +10,9 @@ const PERKS = perksJson as Perk[];
 const STAGE_W = 976;
 const STAGE_H = 840;
 const TOOLTIP_DELAY = 600;
+const MOBILE_QUERY = '(max-width: 760px)';
+/** Tree content width in design pixels — phones scale the tree to fit it */
+const TREE_W = 474;
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string): T =>
   document.getElementById(id) as T;
@@ -34,6 +37,14 @@ let scale = 1;
 let mouse = { x: 0, y: 0 };
 let tooltipTimer = 0;
 let toastTimer = 0;
+let mobile = false;
+let mTab: 'tree' | 'build' = 'tree';
+/** Touch long-press opened the tooltip: the next click only closes it */
+let longPressClick = false;
+let pendingTouch = false;
+let pendingY = 0;
+/** overview row whose slot is highlighted right now */
+let hlSlot: number | null = null;
 
 const SECTION_LABELS: Record<Section, { key: string; y: number }> = {
   basic: { key: 'section.basic', y: 8 },
@@ -111,6 +122,26 @@ function fit() {
   wrap.style.height = `${STAGE_H * scale}px`;
 }
 
+/**
+ * Desktop keeps the fixed 976×840 stage scaled to the window. Phones get a
+ * normal vertical layout (see the mobile block in styles.css): the tree is
+ * scaled to the screen width and the two panes are tabs — Perks / Build.
+ */
+function applyLayout() {
+  mobile = window.matchMedia(MOBILE_QUERY).matches;
+  const wrap = $('wrap');
+  if (mobile) {
+    stage.style.transform = '';
+    wrap.style.width = '';
+    wrap.style.height = '';
+    treeContent.style.setProperty('zoom', String(Math.min(1, window.innerWidth / TREE_W)));
+  } else {
+    treeContent.style.removeProperty('zoom');
+    fit();
+  }
+  stage.dataset.mtab = mTab;
+}
+
 /* ------------------------------------------------------------------- tree */
 
 function buildTree() {
@@ -145,8 +176,13 @@ function buildTree() {
       img.draggable = false;
       b.appendChild(img);
     }
-    b.addEventListener('pointerenter', () => queueTooltip(p));
-    b.addEventListener('pointerleave', hideTooltip);
+    b.addEventListener('pointerenter', (e) => queueTooltip(p, e.pointerType === 'touch', e.clientY));
+    b.addEventListener('pointerleave', (e) => {
+      // on touch there is no hover: keep a shown card, drop a pending one
+      if (e.pointerType === 'touch') window.clearTimeout(tooltipTimer);
+      else hideTooltip();
+    });
+    b.addEventListener('pointercancel', hideTooltip);
     b.addEventListener('click', () => onPerkClick(p));
     frag.appendChild(b);
   }
@@ -158,6 +194,12 @@ function perkButton(id: number): HTMLElement {
 }
 
 function onPerkClick(p: Perk) {
+  // a touch long-press opened the description card — this click only closes it
+  if (longPressClick) {
+    longPressClick = false;
+    hideTooltip();
+    return;
+  }
   hideTooltip();
   if (state.slots.includes(p.id)) {
     setState(L.deselectPerk(state, PERKS, p.id));
@@ -187,8 +229,10 @@ function notSelectableReason(p: Perk): string {
 
 /* ---------------------------------------------------------------- tooltip */
 
-function queueTooltip(p: Perk) {
+function queueTooltip(p: Perk, touch = false, clientY = 0) {
   window.clearTimeout(tooltipTimer);
+  pendingTouch = touch;
+  pendingY = clientY;
   tooltipTimer = window.setTimeout(() => showTooltip(p), TOOLTIP_DELAY);
 }
 
@@ -204,6 +248,15 @@ function showTooltip(p: Perk) {
       <span class="tt-req">${t('tooltip.requires', { req: requirementText(p) })}</span>
     </div>`;
   tooltip.hidden = false;
+  if (pendingTouch) longPressClick = true;
+  if (mobile) {
+    // the card opens on the opposite half of the screen so it never covers
+    // the icon that was just pressed
+    const lower = pendingY > window.innerHeight * 0.5;
+    tooltip.classList.toggle('top', lower);
+    tooltip.classList.toggle('bottom', !lower);
+    return;
+  }
   const w = 266;
   const h = tooltip.offsetHeight;
   let x = mouse.x + 14;
@@ -225,6 +278,7 @@ function hideTooltip() {
 
 function setState(next: CalcState) {
   state = next;
+  hlSlot = null;
   render();
   syncUrl();
 }
@@ -249,8 +303,10 @@ function render() {
 }
 
 function renderHeader() {
-  $('perkCount').textContent = `${L.perkCount(state)}/${L.MAX_PERKS}`;
+  const n = L.perkCount(state);
+  $('perkCount').textContent = `${n}/${L.MAX_PERKS}`;
   $('pointsUsed').textContent = String(L.usedPoints(state, PERKS));
+  $('mTabBadge').textContent = `${n}/${L.MAX_PERKS}`;
 }
 
 function renderTree() {
@@ -267,36 +323,59 @@ function renderOverview() {
     const id = state.slots[i];
     const p = id === null ? null : PERKS[id];
     rows.push(`
-      <div class="ov-row${p ? '' : ' empty'}" data-slot="${i}" ${p ? `data-perk="${p.id}"` : ''}>
+      <div class="ov-row${p ? '' : ' empty'}${i === hlSlot ? ' hl' : ''}" data-slot="${i}" ${p ? `data-perk="${p.id}"` : ''}>
         <span class="ov-num">${i + 1}</span>
         <span class="ov-text">${p ? perkText(p.id).desc : '—'}</span>
       </div>`);
   }
   const ov = $('overview');
+  ov.classList.toggle('expanded', hlSlot !== null);
   const hint = t('ov.hint', { used: L.usedPoints(state, PERKS), max: L.MAX_POINTS });
   ov.innerHTML =
     `<div class="panel-head"><span>${t('ov.title')}</span><span class="panel-hint">${hint}</span></div>
      <div class="ov-rows">${rows.join('')}</div>`;
   ov.querySelectorAll<HTMLElement>('.ov-row[data-perk]').forEach((row) => {
     const p = PERKS[Number(row.dataset.perk)];
-    row.addEventListener('pointerenter', () => queueTooltip(p));
-    row.addEventListener('pointerleave', hideTooltip);
+    const slot = Number(row.dataset.slot);
+    row.addEventListener('pointerenter', (e) => queueTooltip(p, e.pointerType === 'touch', e.clientY));
+    row.addEventListener('pointerleave', (e) => {
+      if (e.pointerType === 'touch') window.clearTimeout(tooltipTimer);
+      else hideTooltip();
+    });
+    // tapping a description opens the full text and lights up the matching slot
+    row.addEventListener('click', () => {
+      hlSlot = hlSlot === slot ? null : slot;
+      render();
+      document.querySelector('.slot.hl')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
   });
 }
 
 function renderReq() {
   const panel = $('reqPanel');
   panel.hidden = !reqShown;
+  // the requirements panel replaces the overview — never both at once
+  $('overview').hidden = reqShown;
   if (!reqShown) return;
+
   const rows: string[] = [];
   for (let i = 0; i < L.MAX_PERKS; i++) {
     const id = state.slots[i];
-    const p = id === null ? null : PERKS[id];
+    if (id === null) continue;
+    const p = PERKS[id];
+    // perks without any requirement (no frame, no achievement) get no row —
+    // the "no requirements" line only appears when the whole list is empty
+    if (!p.ach && !p.frame) continue;
     rows.push(
-      `<div class="req-row${p ? '' : ' empty'}">
+      `<div class="req-row">
          <span class="ov-num">${i + 1}</span>
-         <span class="req-text">${p ? requirementText(p) : '—'}</span>
+         <span class="req-text">${requirementText(p)}</span>
        </div>`,
+    );
+  }
+  if (!rows.length) {
+    rows.push(
+      `<div class="req-row empty"><span class="ov-num"></span><span class="req-text">${t('reqText.none')}</span></div>`,
     );
   }
   panel.innerHTML =
@@ -342,6 +421,51 @@ function renderCompat() {
   lock.classList.toggle('locked', state.locked);
   lock.style.backgroundImage = `url(${asset(`icons/ui/lock-${state.locked ? 3 : main ? 2 : 1}.png`)})`;
   lock.title = state.locked ? t('lock.locked') : main ? t('lock.ready') : t('lock.none');
+
+  renderMobileChip(main);
+}
+
+/**
+ * Phone top bar: the class icon of the build. Gold = restriction (the class is
+ * implied by the picked perks), red = the class lock is on. The slot is always
+ * reserved so the counters don't jump when the icon appears.
+ */
+function renderMobileChip(main: number) {
+  const chip = $('mhClass');
+  const img = $<HTMLImageElement>('mhClassIcon');
+  const show = main > 0;
+  chip.classList.toggle('on', show);
+  chip.classList.toggle('locked', show && state.locked);
+  chip.classList.toggle('restrict', show && !state.locked);
+  chip.setAttribute('aria-hidden', String(!show));
+  if (show) {
+    img.src = asset(`icons/frames/${main}${state.locked ? '-locked' : ''}.png`);
+    chip.title = L.battleframe(main)?.full ?? '';
+  }
+}
+
+/* --------------------------------------------------------------- panel tabs */
+
+/** Overview / Requirements toggle — the header buttons and the phone segment */
+function setPanelTab(showReq: boolean) {
+  reqShown = showReq;
+  $('tabOverview').classList.toggle('active', !showReq);
+  $('tabReq').classList.toggle('active', showReq);
+  document.querySelectorAll<HTMLElement>('#mSeg .m-seg-btn').forEach((b) =>
+    b.classList.toggle('active', (b.dataset.seg === 'req') === showReq),
+  );
+  renderReq();
+}
+
+/** Phone tab bar: Perks (tree) / Build (side panel) */
+function setMTab(tab: 'tree' | 'build') {
+  mTab = tab;
+  stage.dataset.mtab = tab;
+  $('mTabTree').classList.toggle('active', tab === 'tree');
+  $('mTabBuild').classList.toggle('active', tab === 'build');
+  hideTooltip();
+  closeClassPicker();
+  window.scrollTo(0, 0);
 }
 
 function renderPoints() {
@@ -364,7 +488,7 @@ function renderSlots() {
     const p = id === null ? null : PERKS[id];
     cells.push(
       p
-        ? `<button class="slot filled" type="button" data-slot="${i}" data-perk="${p.id}" title="${perkText(p.id).title}">
+        ? `<button class="slot filled${i === hlSlot ? ' hl' : ''}" type="button" data-slot="${i}" data-perk="${p.id}" title="${perkText(p.id).title}">
              <img src="${asset(`icons/perks/${p.id}-out.png`)}" alt="" draggable="false" />
              <span class="slot-cost">${p.cost}</span>
            </button>`
@@ -374,9 +498,17 @@ function renderSlots() {
   wrap.innerHTML = cells.join('');
   wrap.querySelectorAll<HTMLElement>('.slot.filled').forEach((el) => {
     const p = PERKS[Number(el.dataset.perk)];
-    el.addEventListener('pointerenter', () => queueTooltip(p));
-    el.addEventListener('pointerleave', hideTooltip);
+    el.addEventListener('pointerenter', (e) => queueTooltip(p, e.pointerType === 'touch', e.clientY));
+    el.addEventListener('pointerleave', (e) => {
+      if (e.pointerType === 'touch') window.clearTimeout(tooltipTimer);
+      else hideTooltip();
+    });
     el.addEventListener('click', () => {
+      if (longPressClick) {
+        longPressClick = false;
+        hideTooltip();
+        return;
+      }
       hideTooltip();
       setState(L.deselectPerk(state, PERKS, p.id));
     });
@@ -501,8 +633,9 @@ function init() {
   initLang();
   applyStaticTexts();
   renderLangSwitcher();
-  fit();
-  window.addEventListener('resize', fit);
+  applyLayout();
+  window.addEventListener('resize', applyLayout);
+  window.matchMedia(MOBILE_QUERY).addEventListener('change', applyLayout);
   buildTree();
   render();
 
@@ -537,7 +670,8 @@ function init() {
     tree.classList.remove('dragging');
   };
   tree.addEventListener('pointerdown', (e) => {
-    if (e.pointerType === 'touch' || e.button !== 0) return; // touch uses native scroll
+    longPressClick = false;
+    if (mobile || e.pointerType === 'touch' || e.button !== 0) return; // touch: native scroll
     drag = { y: e.clientY, top: tree.scrollTop, moved: false };
     window.addEventListener('pointermove', onDragMove);
     window.addEventListener('pointerup', onDragEnd);
@@ -554,22 +688,17 @@ function init() {
     true,
   );
 
-  // --- tabs
-  const tabOverview = $('tabOverview');
-  const tabReq = $('tabReq');
-  tabOverview.addEventListener('click', () => {
-    reqShown = false;
-    tabOverview.classList.add('active');
-    tabReq.classList.remove('active');
-    renderReq();
-  });
-  tabReq.addEventListener('click', () => {
-    reqShown = true;
-    tabReq.classList.add('active');
-    tabOverview.classList.remove('active');
-    renderReq();
-  });
+  // --- panel tabs: header buttons (desktop) / segment in the Build tab (phone)
+  $('tabOverview').addEventListener('click', () => setPanelTab(false));
+  $('tabReq').addEventListener('click', () => setPanelTab(true));
+  document.querySelectorAll<HTMLElement>('#mSeg .m-seg-btn').forEach((b) =>
+    b.addEventListener('click', () => setPanelTab(b.dataset.seg === 'req')),
+  );
   $('btnHelp').addEventListener('click', openHelp);
+
+  // --- phone tab bar
+  $('mTabTree').addEventListener('click', () => setMTab('tree'));
+  $('mTabBuild').addEventListener('click', () => setMTab('build'));
 
   // --- language menu
   langBtn.addEventListener('click', (e) => {
@@ -633,6 +762,10 @@ function init() {
     }
     if (!langMenu.hidden && !langMenu.contains(target) && !target.closest('#langBtn')) {
       closeLangMenu();
+    }
+    // the touch tooltip card closes on any tap outside the perk/slot rows
+    if (!tooltip.hidden && !tooltip.contains(target) && !target.closest('.perk, .ov-row, .slot')) {
+      hideTooltip();
     }
   });
   document.addEventListener('keydown', (e) => {

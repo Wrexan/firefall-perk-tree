@@ -71,5 +71,7 @@
   "toast.pickClassFirst": "Zuerst einen exklusiven Perk einer Klasse wählen oder eine Klasse auswählen",
   "lang.label": "Sprache",
   "count.title": "Ausgewählte Perks",
-  "points.title": "Verbrauchte Punkte"
+  "points.title": "Verbrauchte Punkte",
+  "mtab.perks": "Perks",
+  "mtab.build": "Build"
 }

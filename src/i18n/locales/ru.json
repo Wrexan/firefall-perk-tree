@@ -71,5 +71,7 @@
   "toast.pickClassFirst": "Сначала выберите эксклюзивный перк класса или класс",
   "lang.label": "Язык",
   "count.title": "Выбрано перков",
-  "points.title": "Использовано очков"
+  "points.title": "Использовано очков",
+  "mtab.perks": "Перки",
+  "mtab.build": "Набор"
 }
