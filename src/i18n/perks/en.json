@@ -1,0 +1,422 @@
+{
+ "0": {
+  "title": "Micro Melding Repulsor",
+  "desc": "Reduces damage taken from Melding damage types by 15%."
+ },
+ "1": {
+  "title": "Antifreeze Nanogel",
+  "desc": "Reduces all ice damage taken by 15%."
+ },
+ "2": {
+  "title": "Neutralizer",
+  "desc": "Reduces damage taken from Poison damage types by 15%"
+ },
+ "3": {
+  "title": "Incalescent Armor",
+  "desc": "Reduces damage taken from Fire and Blast damage types by 15%"
+ },
+ "4": {
+  "title": "Powered Armor",
+  "desc": "Reduces damage taken from Energy damage type by 15%"
+ },
+ "5": {
+  "title": "Kinetic Absorption",
+  "desc": "Reduces damage taken from Kinetic damage types by 15%. Kinetic damage is caused by melee, bullets, and explosives."
+ },
+ "6": {
+  "title": "Sprinter",
+  "desc": "Increases sprint speed by an additional 5%"
+ },
+ "7": {
+  "title": "Prototype Pistons",
+  "desc": "Increases base movement speed by +0.5 meters per second."
+ },
+ "8": {
+  "title": "Fast Hands",
+  "desc": "Increases reload speed by 10%"
+ },
+ "9": {
+  "title": "Recon Nanites",
+  "desc": "Recon Exclusive Perk: Grants a short burst of health (10% of max health) after a kill or assist. Additionally always grants a 5% damage bonus to the user, any squadmates within 100m, and other allies within 8m."
+ },
+ "10": {
+  "title": "Ambush",
+  "desc": "Nighthawk Exclusive Perk: While not acquired by enemy SIN, the Nighthawk's next shot inflicts +30% additional damage. Ambush has a 10 second internal cooldown"
+ },
+ "11": {
+  "title": "Auxiliary Tanks",
+  "desc": "Tigerclaw Exclusive Perk: Grants the Tigerclaw bonus energy regeneration (40 energy/sec) whenever an ability is used"
+ },
+ "12": {
+  "title": "Conduit",
+  "desc": "Each hit of the Charge Rifle grants a stack of Conduit. Upon reaching three stacks, the next shot fired or the next ability activated becomes Empowered, gaining additional effects and consuming all stacks"
+ },
+ "13": {
+  "title": "Dynamic Relay",
+  "desc": "Electron Exclusive Perk: Dealing damage increases the strength of the Electron's shields (+10%), and applying shields increases the Electron's rate of fire (+10%)"
+ },
+ "14": {
+  "title": "Incinerator",
+  "desc": "Firecat Exclusive Perk: Targets that are hit by the Firecat's abilities are briefly set on fire, dealing damage over time (50hp/sec at Lvl 1)"
+ },
+ "15": {
+  "title": "Munitions",
+  "desc": "Arsenal Exclusive Perk: Each ability use provides the Arsenal with additional ammo (10% of Ammo Capacity)"
+ },
+ "16": {
+  "title": "Rally",
+  "desc": "Dragonfly Exclusive Perk: Dealing damage increases the Dragonfly's healing output (+10%), and healing increases the Dragonfly's damage output (+5%)"
+ },
+ "17": {
+  "title": "Persistence",
+  "desc": "Increases base health regeneration by 30%"
+ },
+ "18": {
+  "title": "Combustion Boost",
+  "desc": "Adds an additional +40 Jet Energy"
+ },
+ "19": {
+  "title": "Head Hunter",
+  "desc": "Increases headshot damage by 10%"
+ },
+ "20": {
+  "title": "Quick Hands",
+  "desc": "Reduces weapon switching time by 30%"
+ },
+ "21": {
+  "title": "Grenadier",
+  "desc": "Reduces the cooldown on grenade abilities by 2 seconds"
+ },
+ "22": {
+  "title": "Virus",
+  "desc": "You inflict 5% additional damage with poison weapons and abilities."
+ },
+ "23": {
+  "title": "Quick-Flexing Servos",
+  "desc": "Increases jump height by 3m"
+ },
+ "24": {
+  "title": "Fuel Injectors",
+  "desc": "Increases energy recharge rate by 20%"
+ },
+ "25": {
+  "title": "Bio Reserves",
+  "desc": "Reduces the cooldown of all Healing abilities by 3 seconds"
+ },
+ "26": {
+  "title": "Ballistics Expert",
+  "desc": "Increases your bullet damage by 5%"
+ },
+ "27": {
+  "title": "Harden",
+  "desc": "After taking damage, armor hardens to reduce your next source of damage taken by 25%. Harden has a 7 second internal cooldown"
+ },
+ "28": {
+  "title": "Get a Move On",
+  "desc": "Increases run speed by 10% when weapon is holstered"
+ },
+ "29": {
+  "title": "Hardware Genius",
+  "desc": "Increases damage dealt to deployables, machinery and vehicles by 20%."
+ },
+ "30": {
+  "title": "Combat Veteran",
+  "desc": "Increases reload and weapon switch speed by 15%"
+ },
+ "31": {
+  "title": "Back in Action",
+  "desc": "Reduces respawn timer by 20%"
+ },
+ "32": {
+  "title": "Collateral Analytics",
+  "desc": "Reduces damage done to yourself by 40%"
+ },
+ "33": {
+  "title": "Assault Nanites",
+  "desc": "Assault Exclusive Perk: gain additional healing (10% of max health) when picking up or using health packs. Additionally always grants a 5% speed bonus to the user, any squadmates within 100m, and other allies within 8m."
+ },
+ "34": {
+  "title": "Siphoning Unit",
+  "desc": "Biotech Exclusive Perk: Siphoning Unit heals the user for 10% of any damage or healing they inflict. Additionally always grants 5% maximum health increase to the user, any squadmates within 100m, and any allies within 8m."
+ },
+ "35": {
+  "title": "Necrotic Poison",
+  "desc": "Recluse Exclusive Perk: Dealing poison damage applies a necrotic poison that reduces the target's damage output by 10%"
+ },
+ "36": {
+  "title": "Personal Shield",
+  "desc": "Rhino Exclusive Perk: When activating an ability, the Rhino briefly becomes shielded, absorbing a small amount of damage (10% of max health)"
+ },
+ "37": {
+  "title": "Imminent Threat",
+  "desc": "Mammoth Exclusive Perk: Nearby enemies become vulnerable, increasing the damage they take by 10%"
+ },
+ "38": {
+  "title": "Resilient Plating",
+  "desc": "When below 35% health, the Dreadnaught automatically regenerates 2% of their max health per second. Additionally always grants a 5% damage reduction to the dreadnaught, any squadmates within 100m, and any allies within 8m."
+ },
+ "39": {
+  "title": "Overseer",
+  "desc": "Bastion Exclusive Perk: All repairable deployables near the Bastion become shielded, reducing damage taken by 30%"
+ },
+ "40": {
+  "title": "Repairing Nanites",
+  "desc": "Engineer Exclusive Perk: Your deployables are equipped with self-repair nanites (regenerating 1% per second). Additionally always grants a 5% jet energy bonus to the user, any squadmates within 100m, and other allies within 8m."
+ },
+ "41": {
+  "title": "Ventilator",
+  "desc": "After taking poison damage from a hostile source, reduces poison damage by 50% for 4 seconds. This has a 10 second internal cooldown."
+ },
+ "42": {
+  "title": "Extinguisher",
+  "desc": "After taking fire damage from a hostile source, reduces fire damage by 50% for 4 seconds. This has a 10 second internal cooldownl"
+ },
+ "43": {
+  "title": "Plasma Scoops",
+  "desc": "Reduces all plasma damage taken by 15%. After taking plasma damage, grants bonus energy regeneration (40 energy/sec) for 4 seconds. This has a 10 second internal cooldown."
+ },
+ "44": {
+  "title": "Feedback Circuits",
+  "desc": "Reduces all energy damage taken by 15%. After taking energy damage, feeds back 20% of damage taken to attacker. This has a 10 second internal cooldown."
+ },
+ "45": {
+  "title": "Melding Converter",
+  "desc": "Reduces all melding damage taken by 15%. After taking melding damage, heal 5% of maximum health over 4 seconds. This has a 10 second internal cooldown."
+ },
+ "46": {
+  "title": "Thick Skull",
+  "desc": "Reduces all headshot damage taken by 20%."
+ },
+ "47": {
+  "title": "Insulated Armor",
+  "desc": "Reduces all ice and fire damage taken by 10%"
+ },
+ "48": {
+  "title": "Magnetic Shielding",
+  "desc": "Reduces all plasma and bullet damage taken by 10%."
+ },
+ "49": {
+  "title": "Self-Cleaning Servos",
+  "desc": "Reduces all snare effects and durations by 50%."
+ },
+ "50": {
+  "title": "Reactive Armor",
+  "desc": "Reduces first hit of damage taken by 25%. This has a 10 second internal cooldown."
+ },
+ "51": {
+  "title": "SIN ICE",
+  "desc": "When damaged or added to enemy SIN, tags your attack in SIN."
+ },
+ "52": {
+  "title": "Frequent Patient",
+  "desc": "Increases healing received by 10%"
+ },
+ "53": {
+  "title": "Shields Up",
+  "desc": "Increases the Health of all shields by 20%"
+ },
+ "54": {
+  "title": "Resonating Shields",
+  "desc": "Increases the duration of all shield effects by 2 seconds"
+ },
+ "55": {
+  "title": "Stopping Power",
+  "desc": "Increases the damage of the Shotgun and Grenade Launcher secondary weapons by 20% and adds a knockback effect."
+ },
+ "56": {
+  "title": "Augmented Shield Generators",
+  "desc": "Reduces the cooldown of shield abilities by 2.5 seconds"
+ },
+ "57": {
+  "title": "Physicist",
+  "desc": "Increases weapon charging speed by 10%"
+ },
+ "58": {
+  "title": "Spec. Ops",
+  "desc": "Increases the duration of stealth abilities and reduces cooldown of teleport abilities by 3 seconds."
+ },
+ "59": {
+  "title": "Plasma Enthusiast",
+  "desc": "Energy and Plasma Weapons deal 10% additional damage"
+ },
+ "60": {
+  "title": "Necrotic Bite",
+  "desc": "Increases damage done to Humanoid targets by 10%"
+ },
+ "61": {
+  "title": "Stampede",
+  "desc": "Sprinting snares nearby enemies. Targets within 4m have -50% move speed"
+ },
+ "62": {
+  "title": "Quick-Pivot Servos",
+  "desc": "Increases run speed by 0.5m/s a second and sprint speed by 5%"
+ },
+ "63": {
+  "title": "Knockout",
+  "desc": "Increases damage of melee attack by 20%, and adds a chance to stun the target"
+ },
+ "64": {
+  "title": "Bio Blending",
+  "desc": "Increases damage dealt while at full health by 10%"
+ },
+ "65": {
+  "title": "Epicenter",
+  "desc": "Increases the damage dealt of PBAE abilities by 15%"
+ },
+ "66": {
+  "title": "Resilient Alloys",
+  "desc": "Increases health of your non-shield deployables by 15%"
+ },
+ "67": {
+  "title": "SIN Precision",
+  "desc": "Targets placed into SIN are visible behind walls"
+ },
+ "68": {
+  "title": "Eye of the Tiger",
+  "desc": "Reduces the cooldown of movement abilities by 2.5 seconds"
+ },
+ "69": {
+  "title": "Thick Hide",
+  "desc": "Increases bonus health by 25%."
+ },
+ "70": {
+  "title": "Mounted Firepower",
+  "desc": "Increases the damage of your deployables by 25%"
+ },
+ "71": {
+  "title": "Tactician",
+  "desc": "Grants a 20% chance to reset your ability cooldowns when you inflict a headshot. This effect can trigger once per minute"
+ },
+ "72": {
+  "title": "Kill Stealer",
+  "desc": "Increases damage against critical targets (Below 50% health) by 30%"
+ },
+ "73": {
+  "title": "Sentient Armor",
+  "desc": "When hit, automatically adjusts battleframe armor to reduce damage from that damage type by 20% for 10 seconds. Sentient armor has an internal cooldown of 12 seconds."
+ },
+ "74": {
+  "title": "Catalytic Poisons",
+  "desc": "Targets hit with poison abilities have additional damage dealt as a delayed poison burst (250 hp damage at level 1) several seconds after being infected"
+ },
+ "75": {
+  "title": "Potent Toxins",
+  "desc": "Weapons and Abilities that deal Poison Damage snare targets, slowing them by 30%. This movement slowing lasts 3 seconds."
+ },
+ "76": {
+  "title": "Deflection Plating",
+  "desc": "Enemy bullets that hit you have a 33% chance to ricochet and also damage a nearby enemy"
+ },
+ "77": {
+  "title": "Sure Shot",
+  "desc": "Damaging target has a 10% chance to trigger an +50% rate of fire boost for 3 seconds. Effect can only occur once every 7 seconds."
+ },
+ "78": {
+  "title": "Energy Shaping",
+  "desc": "Changes your melee attack to a SIN blade. SIN blade extends your melee range, increases melee damage by +50%, and changes the melee type to Energy damage"
+ },
+ "79": {
+  "title": "Corpse Combustion",
+  "desc": "When an enemy is killed, there is a 25% chance that their corpse bursts into flames, damaging nearby enemies"
+ },
+ "80": {
+  "title": "High Yield Capacitors",
+  "desc": "Activating your HKM instantly refreshes your cooldowns"
+ },
+ "81": {
+  "title": "Fully Loaded",
+  "desc": "Increases magazine and total ammo capacities by 20%"
+ },
+ "82": {
+  "title": "Combat Medic",
+  "desc": "Reviving incapacitated players will restore them to full health. Additionally, increases the base health regeneration of nearby allies by +20%"
+ },
+ "83": {
+  "title": "Invigorate",
+  "desc": "Activating an ability invigorates the user and their nearby allies; increasing movement and attack speed by 15%"
+ },
+ "84": {
+  "title": "Second Wind",
+  "desc": "Rapidly killing 5 or more enemies when health is critical (Below 30% health) heals the user for 60% of their max health"
+ },
+ "85": {
+  "title": "Hunter",
+  "desc": "Repeatedly striking the same target increases damage +10% per hit. (Maximum of +40% increase)"
+ },
+ "86": {
+  "title": "Toxic Finale",
+  "desc": "Detonate a powerful poison bomb when incapacitated. The Poison cloud inflicts 200hp/sec (at Lvl 1) in a 4m radius"
+ },
+ "87": {
+  "title": "Health Surge",
+  "desc": "Activating an ability heals you for 15% of your max health over 10 seconds"
+ },
+ "88": {
+  "title": "Explosives Expert",
+  "desc": "Increases all explosive damage dealt from abilities by 25%"
+ },
+ "89": {
+  "title": "Rapid Kinesis Assemblage",
+  "desc": "Increases the charge rate of HKM modules by 30%"
+ },
+ "90": {
+  "title": "Concussion Shells",
+  "desc": "Headshots reduce enemy movement speed and attack speed to 25% of normal. Additionally, headshots have a 25% chance to stun targets"
+ },
+ "91": {
+  "title": "Hyper Kinesis Surge",
+  "desc": "When HKM is activated, the user gains a 130% speed boost and a 50% defensive bonus"
+ },
+ "92": {
+  "title": "Hellbent",
+  "desc": "Suffering damage causes your Battleframe offensive systems to go into overdrive, stacking up to +25% bonus damage"
+ },
+ "93": {
+  "title": "Arcing Bolts",
+  "desc": "Energy weapons chain weapon damage to nearby enemies - Each arc inflicts 10% of weapon damage"
+ },
+ "94": {
+  "title": "Hero",
+  "desc": "When health reaches zero, user becomes immune to damage for 5 seconds. Hero has a 15 minute internal cooldown"
+ },
+ "95": {
+  "title": "Auto-Repair",
+  "desc": "Doubles health regeneration when out of combat. Additionally, when greater than 40% life is dealt to the player in one instance of damage, applies the same regeneration bonus"
+ },
+ "96": {
+  "title": "Flame Buffer",
+  "desc": "Activating abilities creates a fire shield that burns nearby enemies (50hp/sec at Lvl 1). After several seconds, the buffer explodes, dealing damage to nearby enemies (200hp at Lvl 1). Uses Immolate's radius if it is equipped"
+ },
+ "97": {
+  "title": "Energy Spikes",
+  "desc": "Activating an ability will deploy an energy spike trap at the users location. Enemies in the trap are snared (-60% movement speed) and take damage over time (100 hp/sec at level 1)"
+ },
+ "98": {
+  "title": "Anatomy Lessons",
+  "desc": "When dealing damage with your weapon, there is a 10% chance to enter a critical state for 5 seconds, increasing weapon damage by +50%"
+ },
+ "99": {
+  "title": "Deployable Repulsor",
+  "desc": "Applies a repulsor unit to all of your owned deployables. The repulsor unit will detect enemies in close proximity and knock them back"
+ },
+ "100": {
+  "title": "Agile",
+  "desc": "Reduces your grenade item and ability cooldowns by one second as well as improving your weapon reload speed by 10%."
+ },
+ "101": {
+  "title": "Trickster",
+  "desc": "When you take damage while below 50% of your maximum health, you vanish in a cloud of bats, becoming invisible for five seconds. (Stealth effects end if you attack.) This effect cannot occur more often than once every 120 seconds."
+ },
+ "102": {
+  "title": "Chaotic Melding",
+  "desc": "Increases Melding damage dealt by 10%, but increases damage taken by melding and chosen by 20%."
+ },
+ "103": {
+  "title": "Melding Corruption",
+  "desc": "Weakens targets hit by Melding damage, causing them to take 10% more damage from all sources for 5 seconds."
+ },
+ "104": {
+  "title": "Chosen Hunter",
+  "desc": "Increases damage dealt to chosen targets by 10%"
+ }
+}

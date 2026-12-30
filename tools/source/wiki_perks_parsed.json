@@ -1,0 +1,794 @@
+{
+ "Agile": {
+  "Name": "Agile",
+  "Level": "a",
+  "Desc": "Reduces your grenade item and ability cooldowns by one second as well as improving your weapon reload speed by 10%.",
+  "Affects": "all [[Battleframes]]",
+  "Combines": "*[[Grenadier]]\n*[[Fast Hands]]\n*[[Combat Veteran]]'s reload.",
+  "Notes": "currently limited to participation in Chosen Crossfire Event from 2014-Sep-12 to 2014-Oct-05 by finishing Mission Accomplished Achievement."
+ },
+ "Ambush": {
+  "Name": "Ambush",
+  "Level": "0",
+  "Desc": "Nighthawk Exclusive Perk: While not acquired by enemy SIN, the Nighthawk's next shot inflicts +30% additional damage. Ambush has a 10 second internal cooldown",
+  "Battleframe": "Nighthawk",
+  "Restricted": "Nighthawk",
+  "Affects": "[[Nighthawk]]"
+ },
+ "Anatomy Lessons": {
+  "Name": "Anatomy Lessons",
+  "Level": "40",
+  "Desc": "When dealing damage with your weapon, there is a 10% chance to enter a critical state for 5 seconds, increasing weapon damage by +50%",
+  "Battleframe": "Recluse",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Antifreeze Nanogel": {
+  "Name": "Antifreeze Nanogel",
+  "Desc": "Reduces all ice damage taken by 15%.",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Sentient Armor]]\n*[[Harden]]"
+ },
+ "Arcing Bolts": {
+  "Name": "Arcing Bolts",
+  "Level": "40",
+  "Battleframe": "Raptor",
+  "Desc": "Energy weapons chain weapon damage to nearby enemies - Each arc inflicts 10% of weapon damage",
+  "Affects": "*[[Bio Rifle]]\n*[[Charge Rifle]]\n*[[Heavy Laser MG]]\n*[[Shock Rail]]\n*[[Tesla Rifle]]\n*[[Boomerang Shot]]"
+ },
+ "Assault Nanites": {
+  "Name": "Assault Nanites",
+  "Level": "0",
+  "Desc": "Assault Exclusive Perk: gain additional healing (10% of max health) when picking up or using health packs. Additionally always grants a 5% speed bonus to the user, any squadmates within 100m, and other allies within 8m.",
+  "Battleframe": "Accord Assault",
+  "Restricted": "Accord Assault, Firecat, Tigerclaw",
+  "Affects": "[[Accord Assault]], [[Firecat]], [[Tigerclaw]]\n\nDoes not affect:\n*[[Supply Station]]"
+ },
+ "Augmented Shield Generators": {
+  "Name": "Augmented Shield Generators",
+  "Level": "20",
+  "Desc": "Reduces the cooldown of shield abilities by 2.5 seconds",
+  "Battleframe": "Electron",
+  "Affects": "*[[Deployable Shield]]\n*[[Shield Wall]]\n*[[Thunderdome]]\n*[[Boomerang Shot]]\nDoes not affect:\n*[[Heavy Armor]]\n*[[Reflective Armor]]\n*[[Triage]]\n*[[Turret Mode]]\n*[[Personal Shield]]",
+  "Combines": "*[[Shields Up]]\n*[[Resonating Shields]]"
+ },
+ "Auto-Repair": {
+  "Name": "Auto-Repair",
+  "Level": "40",
+  "Desc": "Doubles health regeneration when out of combat.  Additionally, when greater than 40% life is dealt to the player in one instance of damage, applies the same regeneration bonus",
+  "Battleframe": "Dragonfly",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Frequent Patient]]\n*[[Persistence]]"
+ },
+ "Auxiliary Tanks": {
+  "Name": "Auxiliary Tanks",
+  "Level": "0",
+  "Desc": "Tigerclaw Exclusive Perk: Grants the Tigerclaw bonus energy regeneration (40 energy/sec) whenever an ability is used",
+  "Battleframe": "Tigerclaw",
+  "Restricted": "Tigerclaw",
+  "Affects": "[[Tigerclaw]]",
+  "Combines": "*[[Combustion Boost]]\n*[[Fuel Injectors]]"
+ },
+ "Back in Action": {
+  "Name": "Back in Action",
+  "Level": "10",
+  "Desc": "Reduces respawn timer by 20%",
+  "Battleframe": "Rhino",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Ballistics Expert": {
+  "Name": "Ballistics Expert",
+  "Level": "10",
+  "Desc": "Increases your bullet damage by 5%",
+  "Battleframe": "Nighthawk",
+  "Affects": "* [[Heavy MG]]\n*[[Barrier HMG]]\n*[[Volcano Machine Gun]]\n*[[Light MG]]\n*[[Sniper Rifle]]\n*[[Smoldering Sniper Rifle]]\n*[[R36 Assault Rifle]]\n*[[Sharpeyed R36]]\n*[[Assault Rifle]]\n*[[Sub-Machine Gun]]\n*[[Shotgun]]\n*[[Burst Rifle]]"
+ },
+ "Bio Blending": {
+  "Name": "Bio Blending",
+  "Level": "20",
+  "Desc": "Increases damage dealt while at full health by 10%",
+  "Battleframe": "Accord Biotech",
+  "Affects": "All [[Battleframe]]s."
+ },
+ "Bio Reserves": {
+  "Name": "Bio Reserves",
+  "Level": "10",
+  "Desc": "Reduces the cooldown of all Healing abilities by 3 seconds",
+  "Battleframe": "Dragonfly",
+  "Affects": "*[[Emergency Response]]\n*[[Healing Ball]]\n*[[Healing Generator]]\n*[[Healing Pillar]]\n*[[Healing Wave]]\n*[[Ghostly Triage]]",
+  "Combines": "*[[Rally]]"
+ },
+ "Catalytic Poisons": {
+  "Name": "Catalytic Poisons",
+  "Level": "30",
+  "Desc": "Targets hit with poison abilities have additional damage dealt as a delayed poison burst (250 hp damage at level 1) several seconds after being infected",
+  "Battleframe": "Accord Biotech",
+  "Affects": "*[[Bio Crossbow]]\n*[[Bio Needler]]\n*[[Plague Blaster]]\n*[[Bio Injector]] -Primary Fire\n*[[Bio Rifle]] -Secondary Fire\n*[[Creeping Death]]\n*[[Evacuate]]\n*[[Necrosis]]\n*[[Accord Chemical Sprayer Arcfold]]\n*[[Healing Ball]]\n*[[Healing Pillar]]\n*[[Healing Wave]]\n*[[Poison Ball]]\n*[[Poison Trail]]\n*[[Blinding Poison Trail]]\n* Weapons with the Bioactive or Virulent Bioactive [[prefix]]",
+  "Combines": "*[[Virus]]\n*[[Necrotic Poison]]\n*[[Potent Toxins]]"
+ },
+ "Chaotic Melding": {
+  "Name": "Chaotic Melding",
+  "Level": "a",
+  "Desc": "Increases Melding damage dealt by 10%, but increases damage taken by melding and chosen by 20%.",
+  "Affects": "All [[Battleframes]].",
+  "Combines": "",
+  "Notes": "Unlocked by completing the \"There's No Place Like Home\" achievement."
+ },
+ "Chosen Hunter": {
+  "Name": "Chosen Hunter",
+  "Level": "a",
+  "Desc": "Increases damage dealt to chosen targets by 10%",
+  "Affects": "All [[battleframe]]s",
+  "Notes": "Unlocked when you complete the [[Achievements#PVE|Scourge of the Chosen]] achievement.\n*Known Bug: This perk is not currently unlocked upon completing the achievement for a lot of players."
+ },
+ "Collateral Analytics": {
+  "Name": "Collateral Analytics",
+  "Level": "10",
+  "Desc": "Reduces damage done to yourself by 40%",
+  "Battleframe": "Firecat",
+  "Affects": "*[[Bio Crossbow]] -secondary fire\n*[[Thermal Cannon]]\n*[[Plasma Cannon]] -primary fire\n*[[Bio Rifle]] -primary fire\n*[[Fusion Cannon]]\n*[[Inferno Cannon]]\n*[[Heavy Plasma MG]]\n*[[Volcano MG]]\n*[[Explosive Rounds]]\n*[[Eruption Rounds]]\n*[[Overload]]\n*[[Particle Beam]]"
+ },
+ "Combat Medic": {
+  "Name": "Combat Medic",
+  "Level": "30",
+  "Desc": "Reviving incapacitated players will restore them to full health.  Additionally, increases the base health regeneration of nearby allies by +20%",
+  "Battleframe": "Dragonfly",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Combat Veteran": {
+  "Name": "Combat Veteran",
+  "Level": "10",
+  "Desc": "Increases reload and weapon switch speed by 15%",
+  "Battleframe": "Arsenal",
+  "Affects": "All [[Battleframe]]s.\n*All Secondary Weapons\n*[[Particle Beam]]\n*[[Combat Shotgun]]\n*[[Accord Mortar Arcfold]]\n*[[Accord Chemical Sprayer Arcfold]]",
+  "Combines": "*[[Fast Hands]]\n*[[Quick Hands]]"
+ },
+ "Combustion Boost": {
+  "Name": "Combustion Boost",
+  "Level": "10",
+  "Desc": "Adds an additional +40 Jet Energy",
+  "Battleframe": "Electron",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Auxiliary Tanks]]\n*[[Fuel Injectors]]"
+ },
+ "Concussion Shells": {
+  "Name": "Concussion Shells",
+  "Level": "40",
+  "Desc": "Headshots reduce enemy movement speed and attack speed to 25% of normal.  Additionally, headshots have a 25% chance to stun targets",
+  "Battleframe": "Nighthawk",
+  "Affects": "All [[Battleframe]]s as long as at least one weapon capable of headshots is equipped."
+ },
+ "Conduit": {
+  "Name": "Conduit",
+  "Level": "0",
+  "Desc": "Each hit of the Charge Rifle grants a stack of Conduit. Upon reaching three stacks, the next shot fired or the next ability activated becomes Empowered, gaining additional effects and consuming all stacks",
+  "Battleframe": "Raptor",
+  "Restricted": "Raptor",
+  "Affects": "*[[Raptor]]\n*[[Charge Rifle]]\n*[[R36 Assault Rifle]]\n*[[Sharpeyed R36]]\n*[[Teleport Shot]]\n*[[Powerfield]]\n*[[SIN Scrambler]]"
+ },
+ "Corpse Combustion": {
+  "Name": "Corpse Combustion",
+  "Level": "30",
+  "Desc": "When an enemy is killed, there is a 25% chance that their corpse bursts into flames, damaging nearby enemies",
+  "Battleframe": "Firecat",
+  "Affects": "All [[Battleframe]]s."
+ },
+ "Deflection Plating": {
+  "Name": "Deflection Plating",
+  "Level": "30",
+  "Desc": "Enemy bullets that hit you have a 33% chance to ricochet and also damage a nearby enemy",
+  "Battleframe": "Accord Dreadnaught",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Kinetic Absorption]]\n*[[Harden]]\n*[[Sentient Armor]]"
+ },
+ "Deployable Repulsor": {
+  "Name": "Deployable Repulsor",
+  "Level": "40",
+  "Desc": "Applies a repulsor unit to all of your owned deployables.  The repulsor unit will detect enemies in close proximity and knock them back",
+  "Battleframe": "Bastion",
+  "Affects": "*[[Charged Pulse Generator]]\n*[[Healing Generator]]\n*[[Heavy Turret]]\n*[[Rocket Turret]]\n*[[Anti-Personnel Turret]]\n*[[Multi Turret]]\n*[[Thunderdome]]\n*[[Sentinel Pod]]\n*[[Supply Station]]\n*[[Claymore]]\n*[[SIN Beacon]]\n*[[Overclocking Station]]",
+  "Combines": "*[[Resilient Alloys]]\n*[[Mounted Firepower]]"
+ },
+ "Dynamic Relay": {
+  "Name": "Dynamic Relay",
+  "Level": "0",
+  "Desc": "Electron Exclusive Perk: Dealing damage increases the strength of the Electron's shields (+10%), and applying shields increases the Electron's rate of fire (+10%)",
+  "Battleframe": "Electron",
+  "Restricted": "Electron",
+  "Affects": "[[Electron]]\n*[[Bulwark]]\n*[[Deployable Shield]]\n*[[Boomerang Shot]]"
+ },
+ "Energy Shaping": {
+  "Name": "Energy Shaping",
+  "Level": "30",
+  "Desc": "Changes your melee attack to a SIN blade. SIN blade extends your melee range, increases melee damage by +50%, and changes the melee type to Energy damage",
+  "Battleframe": "Raptor",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Knockout]]\n*[[Plasma Enthusiast]]"
+ },
+ "Energy Spikes": {
+  "Name": "Energy Spikes",
+  "Level": "40",
+  "Desc": "Activating an ability will deploy an energy spike trap at the users location.  Enemies in the trap are snared (-60% movement speed) and take damage over time (100 hp/sec at level 1)",
+  "Battleframe": "Accord Recon",
+  "Affects": "All [[Battleframe]]s."
+ },
+ "Epicenter": {
+  "Name": "Epicenter",
+  "Level": "20",
+  "Desc": "Increases the damage dealt of PBAE abilities by 15%",
+  "Battleframe": "Firecat",
+  "Affects": "*[[Immolate]]\n*[[Crater]]\n*[[Shielded Crater]]\n*[[Necrosis]]\n*[[Repulsor Blast]]\n*[[Graviton Blast]]\n*[[Absorption Bomb]]\n*[[Sundering Wave]]\n*[[Charge]]\n*[[Tremors]]\n*[[Proximity Response]]\n*[[Rocket Jump]]\nDoes not affect:\n*[[Draconis Core]]"
+ },
+ "Explosives Expert": {
+  "Name": "Explosives Expert",
+  "Level": "40",
+  "Desc": "Increases all explosive damage dealt from abilities by 25%",
+  "Battleframe": "Arsenal",
+  "Affects": "\n*[[Accord Mortar Launcher]]\n*[[Bombs Away]]\n*[[Claymore]]\n*[[Crater]]\n*[[Shielded Crater]]\n*[[Decoy]]\n*[[Advanced Decoy]]\n*[[Explosive Rounds]]\n*[[Missile Shot]]\n*[[Remote Explosive]]\n*[[Shoulder Rockets]]\n*[[Rocket Jump]]\nDoes not affect:\n*[[Particle Beam]]\n*[[Resonating Bolts]]"
+ },
+ "Extinguisher": {
+  "Name": "Extinguisher",
+  "Level": "20",
+  "Desc": "After taking fire damage from a hostile source, reduces fire damage by 50% for 4 seconds. This has a 10 second internal cooldownl",
+  "Battleframe": "Firecat",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Incalescent Armor]]"
+ },
+ "Eye of the Tiger": {
+  "Name": "Eye of the Tiger",
+  "Level": "30",
+  "Desc": "Reduces the cooldown of movement abilities by 2.5 seconds",
+  "Battleframe": "Tigerclaw",
+  "Affects": "*[[Afterburner]]\n*[[Cannonball Afterburner]]\n*[[Charge]]\n*[[Inferno Dash]]\n*[[Trailblaze]]\n*[[Rocket Jump]]\n*[[Emergency Response]]\n*[[Evacuate]]\n*[[Teleport Shot]]\n*[[Teleport Beacon]]"
+ },
+ "Fast Hands": {
+  "Name": "Fast Hands",
+  "Desc": "Increases reload speed by 10%",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Combat Veteran]]"
+ },
+ "Feedback Circuits": {
+  "Name": "Feedback Circuits",
+  "Level": "20",
+  "Desc": "Reduces all energy damage taken by 15%. After taking energy damage, feeds back 20% of damage taken to attacker. This has a 10 second internal cooldown.",
+  "Battleframe": "Raptor",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Powered Armor]]"
+ },
+ "Flame Buffer": {
+  "Name": "Flame Buffer",
+  "Level": "40",
+  "Desc": "Activating abilities creates a fire shield that burns nearby enemies (50hp/sec at Lvl 1).  After several seconds, the buffer explodes, dealing damage to nearby enemies (200hp at Lvl 1). Uses Immolate's radius if it is equipped",
+  "Battleframe": "Firecat",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Immolate]]"
+ },
+ "Frequent Patient": {
+  "Name": "Frequent Patient",
+  "Level": "20",
+  "Desc": "Increases healing received by 10%",
+  "Battleframe": "Dragonfly",
+  "Affects": "All [[Battleframe]]s\n*all healing\n**[[Health Pack]]s\n**[[Stim Pack]]s\n**health regeneration\n**perks\n**healing abilities",
+  "Combines": "*[[Auto-Repair]]\n*[[Persistence]]\n*[[Health Surge]]\n*[[Second Wind]]\n*[[Siphoning Unit]]\n*[[Resilient Plating]]\n*[[Regenerative Plating]]"
+ },
+ "Fuel Injectors": {
+  "Name": "Fuel Injectors",
+  "Level": "10",
+  "Desc": "Increases energy recharge rate by 20%",
+  "Battleframe": "Accord Engineer",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Combustion Boost]]\n*[[Auxiliary Tanks]]"
+ },
+ "Fully Loaded": {
+  "Name": "Fully Loaded",
+  "Level": "30",
+  "Desc": "Increases magazine and total ammo capacities by 20%",
+  "Battleframe": "Arsenal",
+  "Affects": "All [[Battleframe]]s\n\nDoes not affect:\n*[[Particle Beam]]\n*[[Combat Shotgun]]"
+ },
+ "Get a Move On": {
+  "Name": "Get a Move On",
+  "Level": "10",
+  "Desc": "Increases run speed by 10% when weapon is holstered",
+  "Battleframe": "Accord Dreadnaught",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Sprinter]]\n*[[Prototype Pistons]]\n*[[Hyper Kinesis Surge]]\n*[[Quick-Pivot Servos]]"
+ },
+ "Grenadier": {
+  "Name": "Grenadier",
+  "Level": "10",
+  "Desc": "Reduces the cooldown on grenade abilities by 2 seconds",
+  "Battleframe": "Raptor",
+  "Affects": "*[[Cryo Grenade]]\n*[[Burning Cryo Grenade]]\n*[[Smoke Screen]]\n*[[Teleport Beacon]]\n*[[Gravity Field Grenade]]"
+ },
+ "Harden": {
+  "Name": "Harden",
+  "Level": "10",
+  "Desc": "After taking damage, armor hardens to reduce your next source of damage taken by 25%. Harden has a 7 second internal cooldown",
+  "Battleframe": "Mammoth",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Neutralizer]]\n*[[Incalescent Armor]]\n*[[Powered Armor]]\n*[[Kinetic Absorption]]\n*[[Sentient Armor]]\n"
+ },
+ "Hardware Genius": {
+  "Name": "Hardware Genius",
+  "Level": "10",
+  "Desc": "Increases damage dealt to deployables, machinery and vehicles by 20%.",
+  "Battleframe": "Bastion",
+  "Affects": "All [[Battleframe]]s\n*[[Chosen SIN Tower]]\n*[[Chosen Bifold Cannon]]\n*Siphons and siphon hearts in [[Blackwater Anomaly]]\n*[[Necronus]]\n*[[Darkslip]]\n*Generators and Solar Panels in [[Broken Peninsula]]",
+  "Combines": "*[[Chosen Hunter]]\n*[[Necrotic Bite]]"
+ },
+ "Head Hunter": {
+  "Name": "Head Hunter",
+  "Level": "10",
+  "Desc": "Increases headshot damage by 10%",
+  "Battleframe": "Accord Recon",
+  "Affects": "All [[Battleframe]]s as long as they are equipped with a weapon capable of headshots."
+ },
+ "Health Surge": {
+  "Name": "Health Surge",
+  "Level": "40",
+  "Desc": "Activating an ability heals you for 15% of your max health over 10 seconds",
+  "Battleframe": "Mammoth",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Frequent Patient]]\n*[[Persistence]]"
+ },
+ "Hellbent": {
+  "Name": "Hellbent",
+  "Level": "40",
+  "Desc": "Suffering damage causes your Battleframe offensive systems to go into overdrive, stacking up to +25% bonus damage",
+  "Battleframe": "Accord Dreadnaught",
+  "Affects": "Any [[Battleframe]]."
+ },
+ "Hero": {
+  "Name": "Hero",
+  "Level": "40",
+  "Desc": "When health reaches zero, user becomes immune to damage for 5 seconds. Hero has a 15 minute internal cooldown",
+  "Battleframe": "Rhino",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "High Yield Capacitors": {
+  "Name": "High Yield Capacitors",
+  "Level": "30",
+  "Desc": "Activating your HKM instantly refreshes your cooldowns",
+  "Battleframe": "Electron",
+  "Affects": "All [[Battleframe]]s\n*All abilities\n*All calldowns",
+  "Combines": "*[[Tactician]]\n*[[Hyper Kinesis Surge]]"
+ },
+ "Hunter": {
+  "Name": "Hunter",
+  "Level": "40",
+  "Desc": "Repeatedly striking the same target increases damage +10% per hit. (Maximum of +40% increase)",
+  "Battleframe": "Tigerclaw",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Hyper Kinesis Surge": {
+  "Name": "Hyper Kinesis Surge",
+  "Level": "40",
+  "Desc": "When HKM is activated, the user gains a 130% speed boost and a 50% defensive bonus",
+  "Battleframe": "Accord Engineer",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "\n*[[Invigorate]]\n*[[High Yield Capacitors]]"
+ },
+ "Imminent Threat": {
+  "Name": "Imminent Threat",
+  "Level": "0",
+  "Desc": "Mammoth Exclusive Perk: Nearby enemies become vulnerable, increasing the damage they take by 10%",
+  "Battleframe": "Mammoth",
+  "Restricted": "Mammoth",
+  "Affects": "[[Mammoth]]"
+ },
+ "Incalescent Armor": {
+  "Name": "Incalescent Armor",
+  "Desc": "Reduces damage taken from Fire and Blast damage types by 15%",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Sentient Armor]]\n*[[Harden]]"
+ },
+ "Incinerator": {
+  "Name": "Incinerator",
+  "Level": "0",
+  "Desc": "Firecat Exclusive Perk: Targets that are hit by the Firecat's abilities are briefly set on fire, dealing damage over time (50hp/sec at Lvl 1)",
+  "Battleframe": "Firecat",
+  "Restricted": "Firecat",
+  "Affects": "[[Firecat]]"
+ },
+ "Insulated Armor": {
+  "Name": "Insulated Armor",
+  "Level": "20",
+  "Desc": "Reduces all ice and fire damage taken by 10%",
+  "Battleframe": "Arsenal",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Incalescent Armor]]\n*[[Extinguisher]]"
+ },
+ "Invigorate": {
+  "Name": "Invigorate",
+  "Level": "30",
+  "Desc": "Activating an ability invigorates the user and their nearby allies; increasing movement and attack speed by 15%",
+  "Battleframe": "Accord Assault",
+  "Combines": "*[[Hyper Kinesis Surge]]"
+ },
+ "Kill Stealer": {
+  "Name": "Kill Stealer",
+  "Level": "30",
+  "Desc": "Increases damage against critical targets (Below 50% health) by 30%",
+  "Battleframe": "Rhino",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Kinetic Absorption": {
+  "Name": "Kinetic Absorption",
+  "Desc": "Reduces damage taken from Kinetic damage types by 15%. Kinetic damage is caused by melee, bullets, and explosives.",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Sentient Armor]]\n*[[Harden]]\n*[[Deflection Plating]]"
+ },
+ "Knockout": {
+  "Name": "Knockout",
+  "Level": "20",
+  "Desc": "Increases damage of melee attack by 20%, <!--250--> and adds a chance to stun the target",
+  "Battleframe": "Accord Dreadnaught",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Energy Shaping]]"
+ },
+ "Magnetic Shielding": {
+  "Name": "Magnetic Shielding",
+  "Level": "20",
+  "Desc": "Reduces all plasma and bullet damage taken by 10%.",
+  "Battleframe": "Electron",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Kinetic Absorption]]\n*[[Powered Armor]]\n*[[Plasma Scoops]]"
+ },
+ "Melding Converter": {
+  "Name": "Melding Converter",
+  "Level": "20",
+  "Desc": "Reduces all melding damage taken by 15%. After taking melding damage, heal 5% of maximum health over 4 seconds. This has a 10 second internal cooldown.",
+  "Battleframe": "Dragonfly",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Micro Melding Repulsor]]"
+ },
+ "Melding Corruption": {
+  "Name": "Melding Corruption",
+  "Level": "a",
+  "Desc": "Weakens targets hit by Melding damage, causing them to take 10% more damage from all sources for 5 seconds.",
+  "Affects": "all [[Battleframes]]. Actual cost is 5 Perk Points to equip.",
+  "Combines": "",
+  "Notes": "Unlocked by completing the \"the Abyss also Gazes...\" achievement."
+ },
+ "Micro Melding Repulsor": {
+  "Name": "Persistence",
+  "Desc": "Reduces damage taken from Melding damage types by 15%.",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Melding Converter]]"
+ },
+ "Mounted Firepower": {
+  "Name": "Mounted Firepower",
+  "Level": "30",
+  "Desc": "Increases the damage of your deployables by 25%",
+  "Battleframe": "Accord Engineer",
+  "Affects": "*[[Claymore]]\n*[[Heavy Turret]]\n*[[Rocket Turret]]\n*[[Multi Turret]]\n*[[Remote Explosive]]\n*[[Sentinel Pod]]\n*[[Charged Pulse Generator]]\n*[[Anti-Personnel Turret]]",
+  "Combines": "*[[Resilient Alloys]]\n*[[Deployable Repulsor]]"
+ },
+ "Munitions": {
+  "Name": "Munitions",
+  "Level": "0",
+  "Desc": "Arsenal Exclusive Perk: Each ability use provides the Arsenal with additional ammo (10% of Ammo Capacity)",
+  "Battleframe": "Arsenal",
+  "Restricted": "Arsenal",
+  "Affects": "[[Arsenal]]\n\nDoes not affect:\n*[[Particle Beam]] -will not gain ammo\n*[[Combat Shotgun]] -will not gain ammo",
+  "Combines": "*[[Fully Loaded]]"
+ },
+ "Necrotic Bite": {
+  "Name": "Necrotic Bite",
+  "Level": "20",
+  "Desc": "Increases damage done to Humanoid targets by 10%",
+  "Battleframe": "Recluse",
+  "Affects": "All [[Battleframe]]s",
+  "Combines": "*[[Chosen Hunter]]"
+ },
+ "Necrotic Poison": {
+  "Name": "Necrotic Poison",
+  "Level": "0",
+  "Desc": "Recluse Exclusive Perk: Dealing poison damage applies a necrotic poison that reduces the target's damage output by 10%",
+  "Battleframe": "Recluse",
+  "Restricted": "Recluse",
+  "Affects": "[[Recluse]]\n*[[Bio Crossbow]]\n*[[Bio Needler]]\n*[[Plague Blaster]]\n*[[Bio Injector]] -Primary fire\n*[[Creeping Death]]\n*[[Evacuate]]\n*[[Necrosis]]\n*[[Accord Chemical Sprayer Arcfold]]\n*[[Healing Wave]]\n*[[Poison Ball]]\n*[[Poison Trail]]\n*[[Blinding Poison Trail]]\n*Weapons with the Bioactive or Virulent Bioactive [[prefix]].",
+  "Combines": "*[[Catalytic Poisons]]\n*[[Potent Toxins]]\n*[[Virus]]\n"
+ },
+ "Neutralizer": {
+  "Name": "Neutralizer",
+  "Desc": "Reduces damage taken from Poison damage types by 15%",
+  "Affects": "All [[Battleframe]]s.\n*[[Aranha]] Sieger attacks\n*Toxic Aranha gas clouds",
+  "Combines": "*[[Sentient Armor]]\n*[[Harden]]"
+ },
+ "Overseer": {
+  "Name": "Overseer",
+  "Level": "0",
+  "Desc": "Bastion Exclusive Perk: All repairable deployables near the Bastion become shielded, reducing damage taken by 30%",
+  "Battleframe": "Bastion",
+  "Restricted": "Bastion",
+  "Affects": "[[Bastion]]\n*[[Claymore]]\n*[[Heavy Turret]]\n*[[Rocket Turret]]\n*[[Multi Turret]]\n*[[Remote Explosive]]\n*[[Sentinel Pod]]\n*[[Charged Pulse Generator]]\n*[[Thunderdome]]\n*[[SIN Beacon]]\n*[[Healing Generator]]\n*[[Multi-Schema Outpost Auto-Turret]]\n*[[Supply Station]]\n*[[Anti-Personnel Turret]]\n*[[Overclocking Station]]",
+  "Combines": "*[[Repairing Nanites]]"
+ },
+ "Persistence": {
+  "Name": "Persistence",
+  "Level": "10",
+  "Desc": "Increases base health regeneration by 30%",
+  "Battleframe": "Accord Biotech",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Frequent Patient]]\n*[[Auto-Repair]]"
+ },
+ "Personal Shield": {
+  "Name": "Personal Shield",
+  "Level": "0",
+  "Desc": "Rhino Exclusive Perk: When activating an ability, the Rhino briefly becomes shielded, absorbing a small amount of damage (10% of max health)",
+  "Battleframe": "Rhino",
+  "Restricted": "Rhino",
+  "Affects": "[[Rhino]]",
+  "Combines": "*[[Health Surge]]"
+ },
+ "Physicist": {
+  "Name": "Physicist",
+  "Level": "20",
+  "Desc": "Increases weapon charging speed by 10%",
+  "Battleframe": "Raptor",
+  "Affects": "*[[Charge Rifle]]\n*[[Fusion Cannon]] -Secondary fire\n*[[Inferno Cannon]] -Secondary fire\n*[[Heavy MG]] -Primary fire\n*[[Barrier HMG]] -Primary fire\n*[[Volcano MG]] -Primary fire\n*[[Heavy Laser MG]] -Primary fire\n*[[Heavy Plasma MG]] -Primary fire\n*[[Tesla Rifle]] -Primary fire"
+ },
+ "Plasma Enthusiast": {
+  "Name": "Plasma Enthusiast",
+  "Level": "20",
+  "Desc": "Energy and Plasma Weapons deal 10% additional damage",
+  "Battleframe": "Accord Assault",
+  "Affects": "*[[Bio Rifle]] -primary fire\n*[[Charge Rifle]]\n*[[R36 Assault Rifle]] -with [[Overload]] or a fully charged [[Conduit]]\n*[[Sharpeyed R36]] -with [[Overload]] or a fully charged [[Conduit]]\n*[[Fusion Cannon]]\n*[[Heavy Laser MG]]\n*[[Heavy Plasma MG]]\n*[[Plasma Cannon]]\n*[[Dragonborn Plasma Cannon]]\n*[[Shock Rail]]\n*[[Tesla Rifle]]\n*[[Particle Beam]]\nDoes not affect:\n*[[Thermal Cannon]]",
+  "Combines": "*[[Arcing Bolts]]"
+ },
+ "Plasma Scoops": {
+  "Name": "Plasma Scoops",
+  "Level": "20",
+  "Desc": "Reduces all plasma damage taken by 15%. After taking plasma damage, grants bonus energy regeneration (40 energy/sec) for 4 seconds. This has a 10 second internal cooldown.",
+  "Battleframe": "Tigerclaw",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Powered Armor]]"
+ },
+ "Potent Toxins": {
+  "Name": "Potent Toxins",
+  "Level": "30",
+  "Desc": "Weapons and Abilities that deal Poison Damage snare targets, slowing them by 30%. This movement slowing lasts 3 seconds.",
+  "Battleframe": "Recluse",
+  "Affects": "*[[Bio Crossbow]]\n*[[Bio Needler]]\n*[[Plague Blaster]]\n*[[Bio Injector]] -Primary Fire\n*[[Bio Rifle]] -Secondary Fire\n*[[Creeping Death]]\n*[[Evacuate]]\n*[[Necrosis]]\n*[[Accord Chemical Sprayer Arcfold]]\n*[[Healing Ball]]\n*[[Healing Pillar]]\n*[[Healing Wave]]\n*[[Poison Ball]]\n*[[Poison Trail]]\n*[[Blinding Poison Trail]]\n* Weapons with the Bioactive or Virulent Bioactive [[prefix]]",
+  "Combines": "*[[Virus]]\n*[[Necrotic Poison]]\n*[[Catalytic Poisons]]"
+ },
+ "Powered Armor": {
+  "Name": "Powered Armor",
+  "Desc": "Reduces damage taken from Energy damage type by 15%",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Sentient Armor]]\n*[[Feedback Circuits]]"
+ },
+ "Prototype Pistons": {
+  "Name": "Prototype Pistons",
+  "Desc": "Increases base movement speed by +0.5 meters per second.",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Get a Move On]]\n*[[Quick-Pivot Servos]]"
+ },
+ "Quick-Flexing Servos": {
+  "Name": "Quick-Flexing Servos",
+  "Level": "10",
+  "Desc": "Increases jump height by 3m",
+  "Battleframe": "Accord Assault",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Quick-Pivot Servos": {
+  "Name": "Quick-Pivot Servos",
+  "Level": "20",
+  "Desc": "Increases run speed by 0.5m/s a second and sprint speed by 5%",
+  "Battleframe": "Tigerclaw",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Sprinter]]\n*[[Prototype Pistons]]\n*[[Get a Move On]]\n*[[Hyper Kinesis Surge]]"
+ },
+ "Quick Hands": {
+  "Name": "Quick Hands",
+  "Level": "10",
+  "Desc": "Reduces weapon switching time by 30%",
+  "Battleframe": "Tigerclaw",
+  "Affects": "All [[Battleframe]]s\n*[[Particle Beam]]\n*[[Combat Shotgun]]\n*[[Accord Mortar Arcfold]]\n*[[Accord Chemical Sprayer Arcfold]]",
+  "Combines": "*[[Combat Veteran]]"
+ },
+ "Rally": {
+  "Name": "Rally",
+  "Level": "0",
+  "Desc": "Dragonfly Exclusive Perk: Dealing damage increases the Dragonfly's healing output (+10%), and healing increases the Dragonfly's damage output (+5%)",
+  "Battleframe": "Dragonfly",
+  "Restricted": "Dragonfly",
+  "Affects": "[[Dragonfly]]"
+ },
+ "Rapid Kinesis Assemblage": {
+  "Name": "Rapid Kinesis Assemblage",
+  "Level": "40",
+  "Desc": "Increases the charge rate of HKM modules by 30%",
+  "Battleframe": "Electron",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Reactive Armor": {
+  "Name": "Reactive Armor",
+  "Level": "20",
+  "Desc": "Reduces first hit of damage taken by 25%. This has a 10 second internal cooldown.",
+  "Battleframe": "Bastion",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Harden]]\n*[[Sentient Armor]]"
+ },
+ "Recon Nanites": {
+  "Name": "Recon Nanites",
+  "Level": "0",
+  "Desc": "Recon Exclusive Perk: Grants a short burst of health (10% of max health) after a kill or assist. Additionally always grants a 5% damage bonus to the user, any squadmates within 100m, and other allies within 8m.",
+  "Battleframe": "Accord Recon",
+  "Restricted": "Accord Recon, Nighthawk, Raptor",
+  "Affects": "[[Accord Recon]], [[Nighthawk]], [[Raptor]]"
+ },
+ "Repairing Nanites": {
+  "Name": "Repairing Nanites",
+  "Level": "0",
+  "Desc": "Engineer Exclusive Perk: Your deployables are equipped with self-repair nanites (regenerating 1% per second). Additionally always grants a 5% jet energy bonus to the user, any squadmates within 100m, and other allies within 8m.",
+  "Battleframe": "Accord Engineer",
+  "Restricted": "Accord Engineer, Bastion, Electron",
+  "Affects": "*[[Supply Station]]\n*[[Heavy Turret]]\n*[[Rocket Turret]]\n*[[Claymore]]\n*[[Charged Pulse Generator]]\n*[[Anti-Personnel Turret]]\n*[[Multi Turret]]\n*[[Sentinel Pod]]\n*[[Overclocking Station]]",
+  "Combines": "*[[Overseer]]\n*[[Deployable Repulsor]]"
+ },
+ "Resilient Alloys": {
+  "Name": "Resilient Alloys",
+  "Level": "20",
+  "Desc": "Increases health of your non-shield deployables by 15%",
+  "Battleframe": "Bastion",
+  "Affects": "*[[Charged Pulse Generator]]\n*[[Healing Generator]]\n*[[Heavy Turret]]\n*[[Rocket Turret]]\n*[[Charged Pulse Generator]]\n*[[Claymore]]\n*[[Multi Turret]]\n*[[Sentinel Pod]]\n*[[Supply Station]]\n*[[Anti-Personnel Turret]]\n*[[Overclocking Station]]",
+  "Combines": "*[[Mounted Firepower]]\n*[[Overseer]]\n*[[Deployable Repulsor]]\n*[[Repairing Nanites]]"
+ },
+ "Resilient Plating": {
+  "Name": "Resilient Plating",
+  "Level": "0",
+  "Desc": "When below 35% health, the Dreadnaught automatically regenerates 2% of their max health per second. Additionally always grants a 5% damage reduction to the dreadnaught, any squadmates within 100m, and any allies within 8m.",
+  "Battleframe": "Accord Dreadnaught",
+  "Restricted": "Accord Dreadnaught, Mammoth, Rhino",
+  "Affects": "[[Accord Dreadnaught]], [[Mammoth]], [[Rhino]] and [[Arsenal]]"
+ },
+ "Resonating Shields": {
+  "Name": "Resonating Shields",
+  "Level": "20",
+  "Desc": "Increases the duration of all shield effects by 2 seconds",
+  "Battleframe": "Accord Engineer",
+  "Affects": "*[[Bulwark]]\n*[[Deployable Shield]]\n*[[Energy Wall]]\n*[[Personal Shield]]\n*[[Shield Wall]]\n*[[Thunderdome]]\n*[[Boomerang Shot]]\n*[[Rapid Armor]] *Note: only gets a 0.5 sec boost instead of the full 2 seconds.\nDoes not affect:\n*[[Heavy Armor]]\n*[[Reflective Armor]]\n*[[Triage]]\n*[[Ghostly Triage]]\n*[[Shielded Supply Station]]\n*[[Turret Mode]]",
+  "Combines": "*[[Shields Up]]\n*[[Augmented Shield Generators]]"
+ },
+ "Second Wind": {
+  "Name": "Second Wind",
+  "Level": "40",
+  "Desc": "Rapidly killing 5 or more enemies when health is critical (Below 30% health) heals the user for 60% of their max health",
+  "Battleframe": "Accord Assault",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Frequent Patient]]\n*[[Health Surge]]\n*[[Auto-Repair]]"
+ },
+ "Self-Cleaning Servos": {
+  "Name": "Self-Cleaning Servos",
+  "Level": "20",
+  "Desc": "Reduces all snare effects and durations by 50%.",
+  "Battleframe": "Rhino",
+  "Affects": "All [[Battleframe]]s."
+ },
+ "Sentient Armor": {
+  "Name": "Sentient Armor",
+  "Level": "30",
+  "Desc": "When hit, automatically adjusts battleframe armor to reduce damage from that damage type by 20% for 10 seconds. Sentient armor has an internal cooldown of 12 seconds.",
+  "Battleframe": "Bastion",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Incalescent Armor]]\n*[[Kinetic Absorption]]\n*[[Neutralizer]]\n*[[Powered Armor]]\n*[[Harden]]"
+ },
+ "Shields Up": {
+  "Name": "Shields Up",
+  "Level": "20",
+  "Desc": "Increases the Health of all shields by 20%",
+  "Battleframe": "Mammoth",
+  "Affects": "*[[Bulwark]]\n*[[Deployable Shield]]\n*[[Energy Wall]]\n*[[Personal Shield]]\n*[[Shield Wall]]\n*[[Thunderdome]]\n*[[Turret Mode]]\n*[[Boomerang Shot]]\nDoes not affect:\n*[[Heavy Armor]]\n*[[Reflective Armor]]\n*[[Triage]]\n*[[Ghostly Triage]]\n*[[Shielded Supply Station]]",
+  "Combines": "*[[Resonating Shields]]\n*[[Augmented Shield Generators]]"
+ },
+ "SIN ICE": {
+  "Name": "SIN ICE",
+  "Level": "20",
+  "Desc": "When damaged or added to enemy SIN, tags your attack in SIN.",
+  "Battleframe": "Nighthawk",
+  "Affects": "All [[Battleframe]]s."
+ },
+ "SIN Precision": {
+  "Name": "SIN Precision",
+  "Level": "20",
+  "Desc": "Targets placed into SIN are visible behind walls",
+  "Battleframe": "Accord Recon",
+  "Affects": "All [[Battleframe]]s."
+ },
+ "Siphoning Unit": {
+  "Name": "Siphoning Unit",
+  "Level": "0",
+  "Desc": "Biotech Exclusive Perk: Siphoning Unit heals the user for 10% of any damage or healing they inflict. Additionally always grants 5% maximum health increase to the user, any squadmates within 100m, and any allies within 8m.",
+  "Battleframe": "Accord Biotech",
+  "Restricted": "Accord Biotech, Dragonfly, Recluse",
+  "Affects": "[[Accord Biotech]], [[Dragonfly]], [[Recluse]]\nDoes not affect:\n*[[Rally]]"
+ },
+ "Spec. Ops": {
+  "Name": "Spec. Ops",
+  "Level": "20",
+  "Desc": "Increases the duration of stealth abilities and reduces cooldown of teleport abilities by 3 seconds.",
+  "Battleframe": "Nighthawk",
+  "Affects": "*[[Decoy]]\n*[[Advanced Decoy]]\n*[[Smoke Screen]]\n*[[Teleport Beacon]]\n*[[Teleport Shot]]"
+ },
+ "Sprinter": {
+  "Name": "Sprinter",
+  "Desc": "Increases sprint speed by an additional 5%",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Prototype Pistons]]\n*[[Get a Move On]]\n*[[Hyper Kinesis Surge]]\n*[[Quick-Pivot Servos]]"
+ },
+ "Stampede": {
+  "Name": "Stampede",
+  "Level": "20",
+  "Desc": "Sprinting snares nearby enemies. Targets within 4m have -50% move speed",
+  "Battleframe": "Rhino",
+  "Affects": "All [[Battleframes]]"
+ },
+ "Stopping Power": {
+  "Name": "Stopping Power",
+  "Level": "20",
+  "Desc": "Increases the damage of the Shotgun and Grenade Launcher secondary weapons by 20% and adds a knockback effect.",
+  "Battleframe": "Arsenal",
+  "Affects": "*[[Grenade Launcher]]\n*[[Shotgun]]\nDoes not affect:\n*[[Amazonian]]\n*[[Combat Shotgun]]\n*[[Accord Mortar Arcfold]]"
+ },
+ "Sure Shot": {
+  "Name": "Sure Shot",
+  "Level": "30",
+  "Desc": "Damaging target has a 10% chance to trigger an +50% rate of fire boost for 3 seconds.  Effect can only occur once every 7 seconds.",
+  "Battleframe": "Nighthawk",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Tactician": {
+  "Name": "Tactician",
+  "Level": "30",
+  "Desc": "Grants a 20% chance to reset your ability cooldowns when you inflict a headshot. This effect can trigger once per minute",
+  "Battleframe": "Accord Recon",
+  "Affects": "All [[Battleframe]]s as long as they are equipped with a weapon capable of headshots"
+ },
+ "Thick Hide": {
+  "Name": "Thick Hide",
+  "Level": "30",
+  "Desc": "Increases bonus health by 25%.",
+  "Battleframe": "Mammoth",
+  "Affects": "All [[Battleframe]]s"
+ },
+ "Thick Skull": {
+  "Name": "Thick Skull",
+  "Level": "20",
+  "Desc": "Reduces all headshot damage taken by 20%.",
+  "Battleframe": "Mammoth",
+  "Affects": "All [[Battleframe]]s."
+ },
+ "Toxic Finale": {
+  "Name": "Toxic Finale",
+  "Level": "40",
+  "Desc": "Detonate a powerful poison bomb when incapacitated. The Poison cloud inflicts 200hp/sec (at Lvl 1) in a 4m radius",
+  "Battleframe": "Accord Biotech",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Potent Toxins]]\n*[[Virus]]\n*[[Catalytic Poisons]]\n*[[Necrotic Poison]]"
+ },
+ "Trickster": {
+  "Name": "Trickster",
+  "Level": "a",
+  "Desc": "When you take damage while below 50% of your maximum health, you vanish in a cloud of bats, becoming invisible for five seconds. (Stealth effects end if you attack.) This effect cannot occur more often than once every 120 seconds.",
+  "Affects": "all [[Battleframes]]. Actual cost is 2 Perk Points to equip.",
+  "Combines": "",
+  "Notes": "currently limited to participation in Night of the Melding Event from 2014-Oct-31 to 2014-Nov-10 by finishing The Night Will Last Forever Achievement."
+ },
+ "Ventilator": {
+  "Name": "Ventilator",
+  "Level": "20",
+  "Desc": "After taking poison damage from a hostile source, reduces poison damage by 50% for 4 seconds. This has a 10 second internal cooldown.",
+  "Battleframe": "Recluse",
+  "Affects": "All [[Battleframe]]s.",
+  "Combines": "*[[Neutralizer]]"
+ },
+ "Virus": {
+  "Name": "Virus",
+  "Level": "10",
+  "Desc": "You inflict 5% additional damage with poison weapons and abilities.",
+  "Battleframe": "Recluse",
+  "Affects": "*[[Bio Crossbow]]\n*[[Bio Needler]]\n*[[Plague Blaster]]\n*[[Bio Rifle]] -Secondary fire\n*[[Creeping Death]]\n*[[Evacuate]]\n*[[Healing Ball]]\n*[[Healing Pillar]]\n*[[Healing Wave]]\n*[[Necrosis]]\n*[[Poison Ball]]\n*[[Poison Trail]]\n*[[Blinding Poison Trail]]"
+ }
+}

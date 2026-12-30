@@ -1,0 +1,1902 @@
+[
+ {
+  "name": "prc_Ba2",
+  "charId": "30",
+  "x": 192.2,
+  "y": 72.2,
+  "bitmap": "18",
+  "match": "Neutralizer",
+  "iou": 0.998,
+  "second": "Micro Melding Repulsor",
+  "iou2": 0.998,
+  "sec": "basic",
+  "cands": [
+   "Neutralizer",
+   "Micro Melding Repulsor"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 2,
+  "pick": "Neutralizer"
+ },
+ {
+  "name": "prc_Ba3",
+  "charId": "41",
+  "x": 264.2,
+  "y": 72.2,
+  "bitmap": "32",
+  "match": "Insulated Armor",
+  "iou": 0.997,
+  "second": "Incalescent Armor",
+  "iou2": 0.997,
+  "sec": "basic",
+  "cands": [
+   "Incalescent Armor",
+   "Antifreeze Nanogel"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 3,
+  "pick": "Incalescent Armor"
+ },
+ {
+  "name": "prc_Ba4",
+  "charId": "52",
+  "x": 336.2,
+  "y": 72.2,
+  "bitmap": "43",
+  "match": "Powered Armor",
+  "iou": 0.998,
+  "second": "Magnetic Shielding",
+  "iou2": 0.998,
+  "sec": "basic",
+  "cands": [
+   "Powered Armor"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 3,
+  "pick": "Powered Armor"
+ },
+ {
+  "name": "prc_Ba5",
+  "charId": "63",
+  "x": 408.2,
+  "y": 72.2,
+  "bitmap": "54",
+  "match": "Reactive Armor",
+  "iou": 1.0,
+  "second": "Kinetic Absorption",
+  "iou2": 1.0,
+  "sec": "basic",
+  "cands": [
+   "Kinetic Absorption"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Kinetic Absorption"
+ },
+ {
+  "name": "prc_Bb3",
+  "charId": "75",
+  "x": 264.2,
+  "y": 144.2,
+  "bitmap": "66",
+  "match": "Recon Nanites",
+  "iou": 0.998,
+  "second": "Resilient Plating",
+  "iou2": 0.56,
+  "sec": "basic",
+  "cands": [
+   "Recon Nanites"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Recon Nanites"
+ },
+ {
+  "name": "prc_Ba6",
+  "charId": "86",
+  "x": 48.2,
+  "y": 144.2,
+  "bitmap": "77",
+  "match": "Sprinter",
+  "iou": 0.996,
+  "second": "Prototype Pistons",
+  "iou2": 0.835,
+  "sec": "basic",
+  "cands": [
+   "Sprinter"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Sprinter"
+ },
+ {
+  "name": "prc_Bb1",
+  "charId": "97",
+  "x": 120.2,
+  "y": 144.2,
+  "bitmap": "88",
+  "match": "Prototype Pistons",
+  "iou": 0.995,
+  "second": "Sprinter",
+  "iou2": 0.833,
+  "sec": "basic",
+  "cands": [
+   "Prototype Pistons"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Prototype Pistons"
+ },
+ {
+  "name": "prc_Bb2",
+  "charId": "108",
+  "x": 192.2,
+  "y": 144.2,
+  "bitmap": "99",
+  "match": "Fast Hands",
+  "iou": 0.999,
+  "second": "Head Hunter",
+  "iou2": 0.527,
+  "sec": "basic",
+  "cands": [
+   "Fast Hands"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Fast Hands"
+ },
+ {
+  "name": "prc_Bc5",
+  "charId": "118",
+  "x": 408.2,
+  "y": 216.2,
+  "bitmap": "110",
+  "match": "Persistence",
+  "iou": 0.998,
+  "second": "Melding Converter",
+  "iou2": 0.998,
+  "sec": "basic",
+  "cands": [
+   "Persistence"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Persistence"
+ },
+ {
+  "name": "prc_Bc6",
+  "charId": "128",
+  "x": 48.2,
+  "y": 288.2,
+  "bitmap": "120",
+  "match": "Combustion Boost",
+  "iou": 1.0,
+  "second": "Fuel Injectors",
+  "iou2": 0.713,
+  "sec": "basic",
+  "cands": [
+   "Combustion Boost"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Combustion Boost"
+ },
+ {
+  "name": "prc_Bd1",
+  "charId": "138",
+  "x": 120.2,
+  "y": 288.2,
+  "bitmap": "130",
+  "match": "Head Hunter",
+  "iou": 0.996,
+  "second": "Concussion Shells",
+  "iou2": 0.605,
+  "sec": "basic",
+  "cands": [
+   "Head Hunter"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Head Hunter"
+ },
+ {
+  "name": "prc_Bd2",
+  "charId": "148",
+  "x": 192.2,
+  "y": 288.2,
+  "bitmap": "140",
+  "match": "Quick Hands",
+  "iou": 0.992,
+  "second": "Frequent Patient",
+  "iou2": 0.363,
+  "sec": "basic",
+  "cands": [
+   "Quick Hands"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Quick Hands"
+ },
+ {
+  "name": "prc_Bd3",
+  "charId": "158",
+  "x": 264.2,
+  "y": 288.2,
+  "bitmap": "150",
+  "match": "Grenadier",
+  "iou": 0.993,
+  "second": "Agile",
+  "iou2": 0.993,
+  "sec": "basic",
+  "cands": [
+   "Grenadier"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Grenadier"
+ },
+ {
+  "name": "prc_Bd4",
+  "charId": "168",
+  "x": 336.2,
+  "y": 288.2,
+  "bitmap": "160",
+  "match": "Virus",
+  "iou": 0.997,
+  "second": "Ventilator",
+  "iou2": 0.997,
+  "sec": "basic",
+  "cands": [
+   "Virus"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Virus"
+ },
+ {
+  "name": "prc_Bd5",
+  "charId": "178",
+  "x": 408.2,
+  "y": 288.2,
+  "bitmap": "170",
+  "match": "Self-Cleaning Servos",
+  "iou": 0.998,
+  "second": "Quick-Flexing Servos",
+  "iou2": 0.998,
+  "sec": "basic",
+  "cands": [
+   "Quick-Flexing Servos"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Quick-Flexing Servos"
+ },
+ {
+  "name": "prc_Bd6",
+  "charId": "188",
+  "x": 48.2,
+  "y": 360.2,
+  "bitmap": "180",
+  "match": "Fuel Injectors",
+  "iou": 0.999,
+  "second": "Combustion Boost",
+  "iou2": 0.713,
+  "sec": "basic",
+  "cands": [
+   "Fuel Injectors"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Fuel Injectors"
+ },
+ {
+  "name": "prc_Be1",
+  "charId": "198",
+  "x": 120.2,
+  "y": 360.2,
+  "bitmap": "190",
+  "match": "Bio Reserves",
+  "iou": 1.0,
+  "second": "Augmented Shield Generators",
+  "iou2": 0.695,
+  "sec": "basic",
+  "cands": [
+   "Bio Reserves"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Bio Reserves"
+ },
+ {
+  "name": "prc_Be2",
+  "charId": "208",
+  "x": 192.2,
+  "y": 360.2,
+  "bitmap": "200",
+  "match": "Ballistics Expert",
+  "iou": 0.962,
+  "second": "Fast Hands",
+  "iou2": 0.301,
+  "sec": "basic",
+  "cands": [
+   "Ballistics Expert"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Ballistics Expert"
+ },
+ {
+  "name": "prc_Be3",
+  "charId": "218",
+  "x": 264.2,
+  "y": 360.2,
+  "bitmap": "210",
+  "match": "Harden",
+  "iou": 0.997,
+  "second": "Tactician",
+  "iou2": 0.488,
+  "sec": "basic",
+  "cands": [
+   "Harden"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Harden"
+ },
+ {
+  "name": "prc_Id5",
+  "charId": "228",
+  "x": 336.2,
+  "y": 832.2,
+  "bitmap": "220",
+  "match": "Knockout",
+  "iou": 0.998,
+  "second": "Shields Up",
+  "iou2": 0.434,
+  "sec": "inter",
+  "cands": [
+   "Knockout"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Knockout"
+ },
+ {
+  "name": "prc_Be5",
+  "charId": "238",
+  "x": 408.2,
+  "y": 360.2,
+  "bitmap": "230",
+  "match": "Hardware Genius",
+  "iou": 0.998,
+  "second": "Resilient Plating",
+  "iou2": 0.434,
+  "sec": "basic",
+  "cands": [
+   "Hardware Genius"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Hardware Genius"
+ },
+ {
+  "name": "prc_Be6",
+  "charId": "248",
+  "x": 48.2,
+  "y": 432.2,
+  "bitmap": "240",
+  "match": "Combat Veteran",
+  "iou": 0.999,
+  "second": "Epicenter",
+  "iou2": 0.472,
+  "sec": "basic",
+  "cands": [
+   "Combat Veteran"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Combat Veteran"
+ },
+ {
+  "name": "prc_Bf1",
+  "charId": "258",
+  "x": 120.2,
+  "y": 432.2,
+  "bitmap": "250",
+  "match": "Back in Action",
+  "iou": 0.999,
+  "second": "Grenadier",
+  "iou2": 0.572,
+  "sec": "basic",
+  "cands": [
+   "Back in Action"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Back in Action"
+ },
+ {
+  "name": "prc_Bf2",
+  "charId": "268",
+  "x": 192.2,
+  "y": 432.2,
+  "bitmap": "260",
+  "match": "Collateral Analytics",
+  "iou": 0.997,
+  "second": "Energy Spikes",
+  "iou2": 0.43,
+  "sec": "basic",
+  "cands": [
+   "Collateral Analytics"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Collateral Analytics"
+ },
+ {
+  "name": "prc_Ib6",
+  "charId": "278",
+  "x": 408.2,
+  "y": 688.2,
+  "bitmap": "270",
+  "match": "Frequent Patient",
+  "iou": 0.996,
+  "second": "Powered Armor",
+  "iou2": 0.461,
+  "sec": "inter",
+  "cands": [
+   "Frequent Patient"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Frequent Patient"
+ },
+ {
+  "name": "prc_Ic1",
+  "charId": "288",
+  "x": 48.2,
+  "y": 760.2,
+  "bitmap": "280",
+  "match": "Shields Up",
+  "iou": 1.0,
+  "second": "Head Hunter",
+  "iou2": 0.542,
+  "sec": "inter",
+  "cands": [
+   "Shields Up"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Shields Up"
+ },
+ {
+  "name": "prc_Ic2",
+  "charId": "298",
+  "x": 120.2,
+  "y": 760.2,
+  "bitmap": "290",
+  "match": "Resonating Shields",
+  "iou": 0.999,
+  "second": "Auto-Repair",
+  "iou2": 0.879,
+  "sec": "inter",
+  "cands": [
+   "Resonating Shields"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Resonating Shields"
+ },
+ {
+  "name": "prc_Ic3",
+  "charId": "308",
+  "x": 192.2,
+  "y": 760.2,
+  "bitmap": "300",
+  "match": "Stopping Power",
+  "iou": 0.998,
+  "second": "Plasma Scoops",
+  "iou2": 0.79,
+  "sec": "inter",
+  "cands": [
+   "Stopping Power"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Stopping Power"
+ },
+ {
+  "name": "prc_Ic4",
+  "charId": "318",
+  "x": 264.2,
+  "y": 760.2,
+  "bitmap": "310",
+  "match": "Augmented Shield Generators",
+  "iou": 0.977,
+  "second": "Grenadier",
+  "iou2": 0.782,
+  "sec": "inter",
+  "cands": [
+   "Augmented Shield Generators"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Augmented Shield Generators"
+ },
+ {
+  "name": "prc_Ic5",
+  "charId": "328",
+  "x": 336.2,
+  "y": 760.2,
+  "bitmap": "320",
+  "match": "Physicist",
+  "iou": 0.998,
+  "second": "Persistence",
+  "iou2": 0.813,
+  "sec": "inter",
+  "cands": [
+   "Physicist"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Physicist"
+ },
+ {
+  "name": "prc_Ic6",
+  "charId": "338",
+  "x": 408.2,
+  "y": 760.2,
+  "bitmap": "330",
+  "match": "Spec. Ops",
+  "iou": 0.996,
+  "second": "Persistence",
+  "iou2": 0.755,
+  "sec": "inter",
+  "cands": [
+   "Spec. Ops"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Spec. Ops"
+ },
+ {
+  "name": "prc_Id1",
+  "charId": "348",
+  "x": 48.2,
+  "y": 832.2,
+  "bitmap": "340",
+  "match": "Plasma Enthusiast",
+  "iou": 0.997,
+  "second": "Toxic Finale",
+  "iou2": 0.423,
+  "sec": "inter",
+  "cands": [
+   "Plasma Enthusiast"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Plasma Enthusiast"
+ },
+ {
+  "name": "prc_Id2",
+  "charId": "358",
+  "x": 120.2,
+  "y": 832.2,
+  "bitmap": "350",
+  "match": "Necrotic Bite",
+  "iou": 0.999,
+  "second": "Munitions",
+  "iou2": 0.446,
+  "sec": "inter",
+  "cands": [
+   "Necrotic Bite"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Necrotic Bite"
+ },
+ {
+  "name": "prc_Id3",
+  "charId": "368",
+  "x": 192.2,
+  "y": 832.2,
+  "bitmap": "360",
+  "match": "Stampede",
+  "iou": 0.994,
+  "second": "Self-Cleaning Servos",
+  "iou2": 0.437,
+  "sec": "inter",
+  "cands": [
+   "Stampede"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Stampede"
+ },
+ {
+  "name": "prc_Id4",
+  "charId": "378",
+  "x": 264.2,
+  "y": 832.2,
+  "bitmap": "370",
+  "match": "Quick-Pivot Servos",
+  "iou": 0.998,
+  "second": "Fast Hands",
+  "iou2": 0.443,
+  "sec": "inter",
+  "cands": [
+   "Quick-Pivot Servos"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Quick-Pivot Servos"
+ },
+ {
+  "name": "prc_Be4",
+  "charId": "388",
+  "x": 336.2,
+  "y": 360.2,
+  "bitmap": "380",
+  "match": "Get a Move On",
+  "iou": 1.0,
+  "second": "Fast Hands",
+  "iou2": 0.364,
+  "sec": "basic",
+  "cands": [
+   "Get a Move On"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Get a Move On"
+ },
+ {
+  "name": "prc_Id6",
+  "charId": "398",
+  "x": 408.2,
+  "y": 832.2,
+  "bitmap": "390",
+  "match": "Bio Blending",
+  "iou": 0.97,
+  "second": "Trickster",
+  "iou2": 0.322,
+  "sec": "inter",
+  "cands": [
+   "Bio Blending"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Bio Blending"
+ },
+ {
+  "name": "prc_Ie1",
+  "charId": "408",
+  "x": 48.2,
+  "y": 904.2,
+  "bitmap": "400",
+  "match": "Epicenter",
+  "iou": 1.0,
+  "second": "Combat Veteran",
+  "iou2": 0.472,
+  "sec": "inter",
+  "cands": [
+   "Epicenter"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Epicenter"
+ },
+ {
+  "name": "prc_Ie2",
+  "charId": "418",
+  "x": 120.2,
+  "y": 904.2,
+  "bitmap": "410",
+  "match": "Resilient Alloys",
+  "iou": 0.998,
+  "second": "Head Hunter",
+  "iou2": 0.306,
+  "sec": "inter",
+  "cands": [
+   "Resilient Alloys"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Resilient Alloys"
+ },
+ {
+  "name": "prc_Ie3",
+  "charId": "428",
+  "x": 192.2,
+  "y": 904.2,
+  "bitmap": "420",
+  "match": "Trickster",
+  "iou": 0.997,
+  "second": "SIN Precision",
+  "iou2": 0.997,
+  "sec": "inter",
+  "cands": [
+   "SIN Precision",
+   "SIN ICE"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 3,
+  "pick": "SIN Precision"
+ },
+ {
+  "name": "prc_Aa1",
+  "charId": "438",
+  "x": 48.2,
+  "y": 1016.2,
+  "bitmap": "430",
+  "match": "Eye of the Tiger",
+  "iou": 0.999,
+  "second": "Grenadier",
+  "iou2": 0.653,
+  "sec": "adv",
+  "cands": [
+   "Eye of the Tiger"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Eye of the Tiger"
+ },
+ {
+  "name": "prc_Aa2",
+  "charId": "448",
+  "x": 120.2,
+  "y": 1016.2,
+  "bitmap": "440",
+  "match": "Thick Hide",
+  "iou": 0.999,
+  "second": "Stampede",
+  "iou2": 0.397,
+  "sec": "adv",
+  "cands": [
+   "Thick Hide"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Thick Hide"
+ },
+ {
+  "name": "prc_Aa3",
+  "charId": "458",
+  "x": 192.2,
+  "y": 1016.2,
+  "bitmap": "450",
+  "match": "Mounted Firepower",
+  "iou": 0.999,
+  "second": "Combat Veteran",
+  "iou2": 0.325,
+  "sec": "adv",
+  "cands": [
+   "Mounted Firepower"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Mounted Firepower"
+ },
+ {
+  "name": "prc_Aa4",
+  "charId": "468",
+  "x": 264.2,
+  "y": 1016.2,
+  "bitmap": "460",
+  "match": "Tactician",
+  "iou": 0.999,
+  "second": "Harden",
+  "iou2": 0.489,
+  "sec": "adv",
+  "cands": [
+   "Tactician"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Tactician"
+ },
+ {
+  "name": "prc_Aa5",
+  "charId": "478",
+  "x": 336.2,
+  "y": 1016.2,
+  "bitmap": "470",
+  "match": "Kill Stealer",
+  "iou": 1.0,
+  "second": "Chosen Hunter",
+  "iou2": 0.676,
+  "sec": "adv",
+  "cands": [
+   "Kill Stealer"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Kill Stealer"
+ },
+ {
+  "name": "prc_Aa6",
+  "charId": "488",
+  "x": 408.2,
+  "y": 1016.2,
+  "bitmap": "480",
+  "match": "Sentient Armor",
+  "iou": 1.0,
+  "second": "Explosives Expert",
+  "iou2": 0.363,
+  "sec": "adv",
+  "cands": [
+   "Sentient Armor"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Sentient Armor"
+ },
+ {
+  "name": "prc_Ab1",
+  "charId": "498",
+  "x": 48.2,
+  "y": 1088.2,
+  "bitmap": "490",
+  "match": "Catalytic Poisons",
+  "iou": 0.992,
+  "second": "Overseer",
+  "iou2": 0.374,
+  "sec": "adv",
+  "cands": [
+   "Catalytic Poisons"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Catalytic Poisons"
+ },
+ {
+  "name": "prc_Ab2",
+  "charId": "508",
+  "x": 120.2,
+  "y": 1088.2,
+  "bitmap": "500",
+  "match": "Potent Toxins",
+  "iou": 0.991,
+  "second": "Stampede",
+  "iou2": 0.364,
+  "sec": "adv",
+  "cands": [
+   "Potent Toxins"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Potent Toxins"
+ },
+ {
+  "name": "prc_Ab3",
+  "charId": "518",
+  "x": 192.2,
+  "y": 1088.2,
+  "bitmap": "510",
+  "match": "Deflection Plating",
+  "iou": 1.0,
+  "second": "Reactive Armor",
+  "iou2": 0.294,
+  "sec": "adv",
+  "cands": [
+   "Deflection Plating"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Deflection Plating"
+ },
+ {
+  "name": "prc_Bg2",
+  "charId": "529",
+  "x": 192.2,
+  "y": 504.2,
+  "bitmap": "521",
+  "match": "Resilient Plating",
+  "iou": 0.999,
+  "second": "Recon Nanites",
+  "iou2": 0.559,
+  "sec": "basic",
+  "cands": [
+   "Resilient Plating"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Resilient Plating"
+ },
+ {
+  "name": "prc_Ab4",
+  "charId": "539",
+  "x": 264.2,
+  "y": 1088.2,
+  "bitmap": "531",
+  "match": "Sure Shot",
+  "iou": 0.996,
+  "second": "Frequent Patient",
+  "iou2": 0.355,
+  "sec": "adv",
+  "cands": [
+   "Sure Shot"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Sure Shot"
+ },
+ {
+  "name": "prc_Ab5",
+  "charId": "549",
+  "x": 336.2,
+  "y": 1088.2,
+  "bitmap": "541",
+  "match": "Energy Shaping",
+  "iou": 0.996,
+  "second": "Hero",
+  "iou2": 0.326,
+  "sec": "adv",
+  "cands": [
+   "Energy Shaping"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Energy Shaping"
+ },
+ {
+  "name": "prc_Ab6",
+  "charId": "559",
+  "x": 408.2,
+  "y": 1088.2,
+  "bitmap": "551",
+  "match": "Corpse Combustion",
+  "iou": 0.999,
+  "second": "Head Hunter",
+  "iou2": 0.469,
+  "sec": "adv",
+  "cands": [
+   "Corpse Combustion"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Corpse Combustion"
+ },
+ {
+  "name": "prc_Ac1",
+  "charId": "569",
+  "x": 48.2,
+  "y": 1160.2,
+  "bitmap": "561",
+  "match": "High Yield Capacitors",
+  "iou": 0.963,
+  "second": "Eye of the Tiger",
+  "iou2": 0.49,
+  "sec": "adv",
+  "cands": [
+   "High Yield Capacitors"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "High Yield Capacitors"
+ },
+ {
+  "name": "prc_Ac2",
+  "charId": "579",
+  "x": 120.2,
+  "y": 1160.2,
+  "bitmap": "571",
+  "match": "Fully Loaded",
+  "iou": 0.998,
+  "second": "Thick Skull",
+  "iou2": 0.328,
+  "sec": "adv",
+  "cands": [
+   "Fully Loaded"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Fully Loaded"
+ },
+ {
+  "name": "prc_Ya5",
+  "charId": "589",
+  "x": 336.2,
+  "y": 1528.2,
+  "bitmap": "581",
+  "match": "Chosen Hunter",
+  "iou": 0.999,
+  "second": "Kill Stealer",
+  "iou2": 0.677,
+  "sec": "ach",
+  "cands": [
+   "Chosen Hunter"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Chosen Hunter"
+ },
+ {
+  "name": "prc_Ma1",
+  "charId": "599",
+  "x": 48.2,
+  "y": 1272.2,
+  "bitmap": "591",
+  "match": "Second Wind",
+  "iou": 0.985,
+  "second": "Head Hunter",
+  "iou2": 0.33,
+  "sec": "master",
+  "cands": [
+   "Second Wind"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Second Wind"
+ },
+ {
+  "name": "prc_Ma2",
+  "charId": "609",
+  "x": 120.2,
+  "y": 1272.2,
+  "bitmap": "601",
+  "match": "Hunter",
+  "iou": 1.0,
+  "second": "Quick-Pivot Servos",
+  "iou2": 0.259,
+  "sec": "master",
+  "cands": [
+   "Hunter"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Hunter"
+ },
+ {
+  "name": "prc_Ma3",
+  "charId": "619",
+  "x": 192.2,
+  "y": 1272.2,
+  "bitmap": "611",
+  "match": "Toxic Finale",
+  "iou": 1.0,
+  "second": "Head Hunter",
+  "iou2": 0.538,
+  "sec": "master",
+  "cands": [
+   "Toxic Finale"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Toxic Finale"
+ },
+ {
+  "name": "prc_Ac4",
+  "charId": "629",
+  "x": 264.2,
+  "y": 1160.2,
+  "bitmap": "621",
+  "match": "Invigorate",
+  "iou": 1.0,
+  "second": "Health Surge",
+  "iou2": 1.0,
+  "sec": "adv",
+  "cands": [
+   "Invigorate"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Invigorate"
+ },
+ {
+  "name": "prc_Ma5",
+  "charId": "639",
+  "x": 336.2,
+  "y": 1272.2,
+  "bitmap": "631",
+  "match": "Explosives Expert",
+  "iou": 0.956,
+  "second": "Head Hunter",
+  "iou2": 0.46,
+  "sec": "master",
+  "cands": [
+   "Explosives Expert"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Explosives Expert"
+ },
+ {
+  "name": "prc_Ma6",
+  "charId": "649",
+  "x": 408.2,
+  "y": 1272.2,
+  "bitmap": "641",
+  "match": "Rapid Kinesis Assemblage",
+  "iou": 0.997,
+  "second": "Overseer",
+  "iou2": 0.438,
+  "sec": "master",
+  "cands": [
+   "Rapid Kinesis Assemblage"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Rapid Kinesis Assemblage"
+ },
+ {
+  "name": "prc_Mb1",
+  "charId": "659",
+  "x": 48.2,
+  "y": 1344.2,
+  "bitmap": "651",
+  "match": "Concussion Shells",
+  "iou": 0.999,
+  "second": "Head Hunter",
+  "iou2": 0.607,
+  "sec": "master",
+  "cands": [
+   "Concussion Shells"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Concussion Shells"
+ },
+ {
+  "name": "prc_Mb2",
+  "charId": "669",
+  "x": 120.2,
+  "y": 1344.2,
+  "bitmap": "661",
+  "match": "Hyper Kinesis Surge",
+  "iou": 0.986,
+  "second": "Sprinter",
+  "iou2": 0.495,
+  "sec": "master",
+  "cands": [
+   "Hyper Kinesis Surge"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Hyper Kinesis Surge"
+ },
+ {
+  "name": "prc_Mb3",
+  "charId": "679",
+  "x": 192.2,
+  "y": 1344.2,
+  "bitmap": "671",
+  "match": "Hellbent",
+  "iou": 0.994,
+  "second": "Epicenter",
+  "iou2": 0.36,
+  "sec": "master",
+  "cands": [
+   "Hellbent"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Hellbent"
+ },
+ {
+  "name": "prc_Mb4",
+  "charId": "689",
+  "x": 264.2,
+  "y": 1344.2,
+  "bitmap": "681",
+  "match": "Arcing Bolts",
+  "iou": 0.998,
+  "second": "Hyper Kinesis Surge",
+  "iou2": 0.27,
+  "sec": "master",
+  "cands": [
+   "Arcing Bolts"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Arcing Bolts"
+ },
+ {
+  "name": "prc_Mb5",
+  "charId": "699",
+  "x": 336.2,
+  "y": 1344.2,
+  "bitmap": "691",
+  "match": "Hero",
+  "iou": 1.0,
+  "second": "Siphoning Unit",
+  "iou2": 0.631,
+  "sec": "master",
+  "cands": [
+   "Hero"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Hero"
+ },
+ {
+  "name": "prc_Mb6",
+  "charId": "709",
+  "x": 408.2,
+  "y": 1344.2,
+  "bitmap": "701",
+  "match": "Auto-Repair",
+  "iou": 0.999,
+  "second": "Resonating Shields",
+  "iou2": 0.879,
+  "sec": "master",
+  "cands": [
+   "Auto-Repair"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Auto-Repair"
+ },
+ {
+  "name": "prc_Mc1",
+  "charId": "719",
+  "x": 48.2,
+  "y": 1416.2,
+  "bitmap": "711",
+  "match": "Flame Buffer",
+  "iou": 1.0,
+  "second": "Extinguisher",
+  "iou2": 1.0,
+  "sec": "master",
+  "cands": [
+   "Flame Buffer"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Flame Buffer"
+ },
+ {
+  "name": "prc_Mc2",
+  "charId": "729",
+  "x": 120.2,
+  "y": 1416.2,
+  "bitmap": "721",
+  "match": "Energy Spikes",
+  "iou": 0.998,
+  "second": "Reactive Armor",
+  "iou2": 0.601,
+  "sec": "master",
+  "cands": [
+   "Energy Spikes"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Energy Spikes"
+ },
+ {
+  "name": "prc_Mc3",
+  "charId": "739",
+  "x": 192.2,
+  "y": 1416.2,
+  "bitmap": "731",
+  "match": "Thick Skull",
+  "iou": 1.0,
+  "second": "Anatomy Lessons",
+  "iou2": 1.0,
+  "sec": "master",
+  "cands": [
+   "Anatomy Lessons"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Anatomy Lessons"
+ },
+ {
+  "name": "prc_Mc4",
+  "charId": "749",
+  "x": 264.2,
+  "y": 1416.2,
+  "bitmap": "741",
+  "match": "Deployable Repulsor",
+  "iou": 0.996,
+  "second": "Plasma Scoops",
+  "iou2": 0.506,
+  "sec": "master",
+  "cands": [
+   "Deployable Repulsor"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Deployable Repulsor"
+ },
+ {
+  "name": "prc_Bb4",
+  "charId": "760",
+  "x": 336.2,
+  "y": 144.2,
+  "bitmap": "752",
+  "match": "Ambush",
+  "iou": 0.994,
+  "second": "Rapid Kinesis Assemblage",
+  "iou2": 0.376,
+  "sec": "basic",
+  "cands": [
+   "Ambush"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Ambush"
+ },
+ {
+  "name": "prc_Bb5",
+  "charId": "771",
+  "x": 408.2,
+  "y": 144.2,
+  "bitmap": "763",
+  "match": "Auxiliary Tanks",
+  "iou": 0.992,
+  "second": "Combat Veteran",
+  "iou2": 0.374,
+  "sec": "basic",
+  "cands": [
+   "Auxiliary Tanks"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Auxiliary Tanks"
+ },
+ {
+  "name": "prc_Bb6",
+  "charId": "782",
+  "x": 48.2,
+  "y": 216.2,
+  "bitmap": "774",
+  "match": "Conduit",
+  "iou": 0.999,
+  "second": "Energy Spikes",
+  "iou2": 0.435,
+  "sec": "basic",
+  "cands": [
+   "Conduit"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Conduit"
+ },
+ {
+  "name": "prc_Bc1",
+  "charId": "793",
+  "x": 120.2,
+  "y": 216.2,
+  "bitmap": "785",
+  "match": "Dynamic Relay",
+  "iou": 0.998,
+  "second": "Overseer",
+  "iou2": 0.429,
+  "sec": "basic",
+  "cands": [
+   "Dynamic Relay"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Dynamic Relay"
+ },
+ {
+  "name": "prc_Bc2",
+  "charId": "804",
+  "x": 192.2,
+  "y": 216.2,
+  "bitmap": "796",
+  "match": "Incinerator",
+  "iou": 0.998,
+  "second": "Energy Spikes",
+  "iou2": 0.441,
+  "sec": "basic",
+  "cands": [
+   "Incinerator"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Incinerator"
+ },
+ {
+  "name": "prc_Bc3",
+  "charId": "815",
+  "x": 264.2,
+  "y": 216.2,
+  "bitmap": "807",
+  "match": "Munitions",
+  "iou": 0.996,
+  "second": "Necrotic Bite",
+  "iou2": 0.446,
+  "sec": "basic",
+  "cands": [
+   "Munitions"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Munitions"
+ },
+ {
+  "name": "prc_Bc4",
+  "charId": "826",
+  "x": 336.2,
+  "y": 216.2,
+  "bitmap": "818",
+  "match": "Rally",
+  "iou": 0.984,
+  "second": "Munitions",
+  "iou2": 0.346,
+  "sec": "basic",
+  "cands": [
+   "Rally"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Rally"
+ },
+ {
+  "name": "prc_Bf3",
+  "charId": "837",
+  "x": 264.2,
+  "y": 432.2,
+  "bitmap": "829",
+  "match": "Assault Nanites",
+  "iou": 0.999,
+  "second": "Epicenter",
+  "iou2": 0.397,
+  "sec": "basic",
+  "cands": [
+   "Assault Nanites"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Assault Nanites"
+ },
+ {
+  "name": "prc_Bf4",
+  "charId": "848",
+  "x": 336.2,
+  "y": 432.2,
+  "bitmap": "840",
+  "match": "Siphoning Unit",
+  "iou": 0.992,
+  "second": "Hero",
+  "iou2": 0.637,
+  "sec": "basic",
+  "cands": [
+   "Siphoning Unit"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Siphoning Unit"
+ },
+ {
+  "name": "prc_Bf5",
+  "charId": "859",
+  "x": 408.2,
+  "y": 432.2,
+  "bitmap": "851",
+  "match": "Necrotic Poison",
+  "iou": 0.999,
+  "second": "Melding Corruption",
+  "iou2": 0.999,
+  "sec": "basic",
+  "cands": [
+   "Necrotic Poison"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 3,
+  "pick": "Necrotic Poison"
+ },
+ {
+  "name": "prc_Bf6",
+  "charId": "870",
+  "x": 48.2,
+  "y": 504.2,
+  "bitmap": "862",
+  "match": "Personal Shield",
+  "iou": 0.997,
+  "second": "Assault Nanites",
+  "iou2": 0.332,
+  "sec": "basic",
+  "cands": [
+   "Personal Shield"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Personal Shield"
+ },
+ {
+  "name": "prc_Bg1",
+  "charId": "881",
+  "x": 120.2,
+  "y": 504.2,
+  "bitmap": "873",
+  "match": "Imminent Threat",
+  "iou": 0.996,
+  "second": "Back in Action",
+  "iou2": 0.338,
+  "sec": "basic",
+  "cands": [
+   "Imminent Threat"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Imminent Threat"
+ },
+ {
+  "name": "prc_Bg3",
+  "charId": "892",
+  "x": 264.2,
+  "y": 504.2,
+  "bitmap": "884",
+  "match": "Overseer",
+  "iou": 0.999,
+  "second": "Thick Skull",
+  "iou2": 0.475,
+  "sec": "basic",
+  "cands": [
+   "Overseer"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Overseer"
+ },
+ {
+  "name": "prc_Bg4",
+  "charId": "903",
+  "x": 336.2,
+  "y": 504.2,
+  "bitmap": "895",
+  "match": "Repairing Nanites",
+  "iou": 0.991,
+  "second": "Necrotic Bite",
+  "iou2": 0.417,
+  "sec": "basic",
+  "cands": [
+   "Repairing Nanites"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Repairing Nanites"
+ },
+ {
+  "name": "prc_Ac3",
+  "charId": "913",
+  "x": 192.2,
+  "y": 1160.2,
+  "bitmap": "905",
+  "match": "Combat Medic",
+  "iou": 0.993,
+  "second": "Munitions",
+  "iou2": 0.312,
+  "sec": "adv",
+  "cands": [
+   "Combat Medic"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Combat Medic"
+ },
+ {
+  "name": "prc_Ma4",
+  "charId": "921",
+  "x": 264.2,
+  "y": 1272.2,
+  "bitmap": "621",
+  "match": "Invigorate",
+  "iou": 1.0,
+  "second": "Health Surge",
+  "iou2": 1.0,
+  "sec": "master",
+  "cands": [
+   "Health Surge"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Health Surge"
+ },
+ {
+  "name": "prc_Ya1",
+  "charId": "929",
+  "x": 48.2,
+  "y": 1528.2,
+  "bitmap": "150",
+  "match": "Grenadier",
+  "iou": 0.993,
+  "second": "Agile",
+  "iou2": 0.993,
+  "sec": "ach",
+  "cands": [
+   "Agile"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Agile"
+ },
+ {
+  "name": "prc_Ba1",
+  "charId": "937",
+  "x": 48.2,
+  "y": 72.2,
+  "bitmap": "18",
+  "match": "Neutralizer",
+  "iou": 0.998,
+  "second": "Micro Melding Repulsor",
+  "iou2": 0.998,
+  "sec": "basic",
+  "cands": [
+   "Neutralizer",
+   "Micro Melding Repulsor"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 2,
+  "pick": "Micro Melding Repulsor"
+ },
+ {
+  "name": "prc_Ia1",
+  "charId": "945",
+  "x": 48.2,
+  "y": 616.2,
+  "bitmap": "160",
+  "match": "Virus",
+  "iou": 0.997,
+  "second": "Ventilator",
+  "iou2": 0.997,
+  "sec": "inter",
+  "cands": [
+   "Ventilator"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Ventilator"
+ },
+ {
+  "name": "prc_Ia2",
+  "charId": "953",
+  "x": 120.2,
+  "y": 616.2,
+  "bitmap": "711",
+  "match": "Flame Buffer",
+  "iou": 1.0,
+  "second": "Extinguisher",
+  "iou2": 1.0,
+  "sec": "inter",
+  "cands": [
+   "Extinguisher"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Extinguisher"
+ },
+ {
+  "name": "prc_Ia3",
+  "charId": "961",
+  "x": 192.2,
+  "y": 616.2,
+  "bitmap": "300",
+  "match": "Stopping Power",
+  "iou": 0.998,
+  "second": "Plasma Scoops",
+  "iou2": 0.79,
+  "sec": "inter",
+  "cands": [
+   "Stopping Power"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 1,
+  "pick": "Plasma Scoops"
+ },
+ {
+  "name": "prc_Ia4",
+  "charId": "970",
+  "x": 264.2,
+  "y": 616.2,
+  "bitmap": "43",
+  "match": "Powered Armor",
+  "iou": 0.998,
+  "second": "Magnetic Shielding",
+  "iou2": 0.998,
+  "sec": "inter",
+  "cands": [
+   "Magnetic Shielding",
+   "Feedback Circuits"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 3,
+  "pick": "Feedback Circuits"
+ },
+ {
+  "name": "prc_Ia5",
+  "charId": "978",
+  "x": 336.2,
+  "y": 616.2,
+  "bitmap": "110",
+  "match": "Persistence",
+  "iou": 0.998,
+  "second": "Melding Converter",
+  "iou2": 0.998,
+  "sec": "inter",
+  "cands": [
+   "Melding Converter"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Melding Converter"
+ },
+ {
+  "name": "prc_Ia6",
+  "charId": "986",
+  "x": 408.2,
+  "y": 616.2,
+  "bitmap": "731",
+  "match": "Thick Skull",
+  "iou": 1.0,
+  "second": "Anatomy Lessons",
+  "iou2": 1.0,
+  "sec": "inter",
+  "cands": [
+   "Thick Skull"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Thick Skull"
+ },
+ {
+  "name": "prc_Ib1",
+  "charId": "995",
+  "x": 48.2,
+  "y": 688.2,
+  "bitmap": "32",
+  "match": "Insulated Armor",
+  "iou": 0.997,
+  "second": "Incalescent Armor",
+  "iou2": 0.997,
+  "sec": "inter",
+  "cands": [
+   "Insulated Armor"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 3,
+  "pick": "Insulated Armor"
+ },
+ {
+  "name": "prc_Ib2",
+  "charId": "1004",
+  "x": 120.2,
+  "y": 688.2,
+  "bitmap": "43",
+  "match": "Powered Armor",
+  "iou": 0.998,
+  "second": "Magnetic Shielding",
+  "iou2": 0.998,
+  "sec": "inter",
+  "cands": [
+   "Magnetic Shielding",
+   "Feedback Circuits"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 3,
+  "pick": "Magnetic Shielding"
+ },
+ {
+  "name": "prc_Ib3",
+  "charId": "1012",
+  "x": 192.2,
+  "y": 688.2,
+  "bitmap": "170",
+  "match": "Self-Cleaning Servos",
+  "iou": 0.998,
+  "second": "Quick-Flexing Servos",
+  "iou2": 0.998,
+  "sec": "inter",
+  "cands": [
+   "Self-Cleaning Servos"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Self-Cleaning Servos"
+ },
+ {
+  "name": "prc_Ib4",
+  "charId": "1021",
+  "x": 264.2,
+  "y": 688.2,
+  "bitmap": "54",
+  "match": "Reactive Armor",
+  "iou": 1.0,
+  "second": "Kinetic Absorption",
+  "iou2": 1.0,
+  "sec": "inter",
+  "cands": [
+   "Reactive Armor"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 2,
+  "pick": "Reactive Armor"
+ },
+ {
+  "name": "prc_Ib5",
+  "charId": "1029",
+  "x": 336.2,
+  "y": 688.2,
+  "bitmap": "420",
+  "match": "Trickster",
+  "iou": 0.997,
+  "second": "SIN Precision",
+  "iou2": 0.997,
+  "sec": "inter",
+  "cands": [
+   "SIN Precision",
+   "SIN ICE"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 3,
+  "pick": "SIN ICE"
+ },
+ {
+  "name": "prc_Ya2",
+  "charId": "1037",
+  "x": 120.2,
+  "y": 1528.2,
+  "bitmap": "420",
+  "match": "Trickster",
+  "iou": 0.997,
+  "second": "SIN Precision",
+  "iou2": 0.997,
+  "sec": "ach",
+  "cands": [
+   "Trickster"
+  ],
+  "ncand": 1,
+  "tier_cands_all": 3,
+  "pick": "Trickster"
+ },
+ {
+  "name": "prc_Ya3",
+  "charId": "1046",
+  "x": 192.2,
+  "y": 1528.2,
+  "bitmap": "851",
+  "match": "Necrotic Poison",
+  "iou": 0.999,
+  "second": "Melding Corruption",
+  "iou2": 0.999,
+  "sec": "ach",
+  "cands": [
+   "Melding Corruption",
+   "Chaotic Melding"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 3,
+  "pick": "Chaotic Melding"
+ },
+ {
+  "name": "prc_Ya4",
+  "charId": "1054",
+  "x": 264.2,
+  "y": 1528.2,
+  "bitmap": "851",
+  "match": "Necrotic Poison",
+  "iou": 0.999,
+  "second": "Melding Corruption",
+  "iou2": 0.999,
+  "sec": "ach",
+  "cands": [
+   "Melding Corruption",
+   "Chaotic Melding"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 3,
+  "pick": "Melding Corruption"
+ },
+ {
+  "name": "AntiNanogel",
+  "charId": "1063",
+  "x": 120.2,
+  "y": 72.2,
+  "bitmap": "32",
+  "match": "Insulated Armor",
+  "iou": 0.997,
+  "second": "Incalescent Armor",
+  "iou2": 0.997,
+  "sec": "basic",
+  "cands": [
+   "Incalescent Armor",
+   "Antifreeze Nanogel"
+  ],
+  "ncand": 2,
+  "tier_cands_all": 3,
+  "pick": "Antifreeze Nanogel"
+ }
+]

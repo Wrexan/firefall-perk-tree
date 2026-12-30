@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Firefall Perk Calculator</title>
+    <meta name="description" content="Firefall perk calculator — plan a build of 10 perks within 21 points, check class restrictions and share the build code" />
+  </head>
+  <body>
+    <div id="wrap">
+      <div id="stage" class="stage">
+        <!-- Top bar -->
+        <header class="topbar">
+          <div class="brand" data-i18n="brand">Perks</div>
+          <div class="count" id="perkCount" data-i18n-title="count.title">0/10</div>
+          <div class="points-head" data-i18n-title="points.title">
+            <span data-i18n="pointsLabel">Points:</span> <b id="pointsUsed">0</b><span id="pointsMax">/21</span>
+          </div>
+          <nav class="top-actions">
+            <button class="tab-btn active" id="tabOverview" type="button" data-i18n="tabs.overview">Overview</button>
+            <button class="tab-btn" id="tabReq" type="button" data-i18n="tabs.req">Requirements</button>
+            <button class="tab-btn" id="btnHelp" type="button" data-i18n="tabs.help">Help</button>
+            <div class="lang" id="lang">
+              <button class="lang-btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false">
+                <span id="langCode">EN</span><span class="lang-caret">▾</span>
+              </button>
+              <div class="lang-menu" id="langMenu" role="listbox" hidden></div>
+            </div>
+          </nav>
+        </header>
+
+        <!-- Perk tree -->
+        <section class="tree" id="tree" aria-label="Perk tree">
+          <div class="tree-content" id="treeContent"></div>
+        </section>
+
+        <!-- Right panel -->
+        <aside class="side">
+          <section class="overview" id="overview" aria-label="Selected perks"></section>
+
+          <section class="req-panel" id="reqPanel" hidden aria-label="Requirements"></section>
+
+          <div class="labels-row">
+            <span class="lbl lbl-compat" data-i18n="labels.compat">Compatibility</span>
+            <span class="lbl lbl-restrict" data-i18n="labels.restrict">Restrictions</span>
+            <span class="lbl lbl-block" data-i18n="labels.block">Lock</span>
+          </div>
+
+          <section class="compat-row" id="compatRow" aria-label="Compatible classes"></section>
+          <section class="classes" id="classes" aria-label="Main class"></section>
+          <button class="lock-btn" id="lockBtn" type="button"></button>
+
+          <section class="points" id="points">
+            <div class="points-line">
+              <span class="points-label" data-i18n="points.used">Points used</span>
+              <span class="points-right"><span class="points-value" id="pointsValue">0</span><span class="points-max">/21</span></span>
+            </div>
+            <div class="meter" id="meter"></div>
+            <div class="points-sub"><span data-i18n="points.perks">Perks</span><span id="pointsPerks">0/10</span></div>
+          </section>
+
+          <section class="slots" id="slots" aria-label="Selected perks"></section>
+
+          <button
+            class="btn btn-link"
+            id="btnCopyLink"
+            type="button"
+            data-i18n="btn.copylink"
+            data-i18n-title="btn.copylink.title"
+          >
+            Copy link
+          </button>
+          <button
+            class="btn btn-respec"
+            id="btnRespec"
+            type="button"
+            data-i18n="btn.respec"
+            data-i18n-title="btn.respec.title"
+          >
+            Reset
+          </button>
+
+          <div class="code-wrap">
+            <input class="code-input" id="codeInput" maxlength="20" spellcheck="false" autocomplete="off" />
+          </div>
+          <button
+            class="btn btn-copy"
+            id="btnCopyCode"
+            type="button"
+            data-i18n="btn.copy"
+            data-i18n-title="btn.copy.title"
+          >
+            Copy
+          </button>
+          <button
+            class="btn btn-apply"
+            id="btnApply"
+            type="button"
+            data-i18n="btn.apply"
+            data-i18n-title="btn.apply.title"
+          >
+            Apply
+          </button>
+          <button
+            class="btn btn-copypsd"
+            id="btnCopyPsd"
+            type="button"
+            data-i18n="btn.bb"
+            data-i18n-title="btn.bb.title"
+          >
+            BB-code
+          </button>
+        </aside>
+
+        <!-- Popups -->
+        <div class="tooltip" id="tooltip" hidden></div>
+        <div class="class-picker" id="classPicker" hidden></div>
+        <div class="help-modal" id="helpModal" hidden></div>
+        <div class="toast" id="toast" hidden></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
