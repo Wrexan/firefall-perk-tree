@@ -1,0 +1,422 @@
+{
+ "0": {
+  "title": "Micro-repulsor de Melding",
+  "desc": "Reduce un 15 % el daño recibido de los tipos de daño de Melding."
+ },
+ "1": {
+  "title": "Nanogel anticongelante",
+  "desc": "Reduce un 15 % todo el daño de hielo recibido."
+ },
+ "2": {
+  "title": "Neutralizador",
+  "desc": "Reduce un 15 % el daño recibido de los tipos de daño de veneno."
+ },
+ "3": {
+  "title": "Armadura incandescente",
+  "desc": "Reduce un 15 % el daño recibido de los tipos de daño de fuego y explosión."
+ },
+ "4": {
+  "title": "Armadura energética",
+  "desc": "Reduce un 15 % el daño recibido del tipo de daño de energía."
+ },
+ "5": {
+  "title": "Absorción cinética",
+  "desc": "Reduce un 15 % el daño recibido de los tipos de daño cinéticos. El daño cinético lo causan el cuerpo a cuerpo, las balas y los explosivos."
+ },
+ "6": {
+  "title": "Sprinter",
+  "desc": "Aumenta un 5 % adicional la velocidad de sprint."
+ },
+ "7": {
+  "title": "Pistones prototipo",
+  "desc": "Aumenta la velocidad de movimiento base en +0,5 metros por segundo."
+ },
+ "8": {
+  "title": "Manos rápidas",
+  "desc": "Aumenta un 10 % la velocidad de recarga."
+ },
+ "9": {
+  "title": "Nanitas de Recon",
+  "desc": "Perk exclusivo de Recon: otorga un breve estallido de salud (10 % de la salud máxima) tras una baja o asistencia. Además, otorga siempre un 5 % de bonificación de daño a ti, a los compañeros de escuadrón en un radio de 100 m y a otros aliados en un radio de 8 m."
+ },
+ "10": {
+  "title": "Emboscada",
+  "desc": "Perk exclusivo de Nighthawk: mientras el SIN enemigo no detecte al Nighthawk, el siguiente disparo inflige un +30 % de daño adicional. Emboscada tiene una recarga interna de 10 segundos."
+ },
+ "11": {
+  "title": "Tanques auxiliares",
+  "desc": "Perk exclusivo de Tigerclaw: otorga al Tigerclaw regeneración de energía adicional (40 de energía/seg.) siempre que se usa una habilidad."
+ },
+ "12": {
+  "title": "Conducto",
+  "desc": "Cada impacto del Charge Rifle otorga una acumulación de Conducto. Al llegar a tres acumulaciones, el siguiente disparo o la siguiente habilidad se potencian, obtienen efectos adicionales y consumen todas las acumulaciones."
+ },
+ "13": {
+  "title": "Relé dinámico",
+  "desc": "Perk exclusivo de Electron: infligir daño aumenta la potencia de los escudos del Electron (+10 %), y aplicar escudos aumenta su cadencia de disparo (+10 %)."
+ },
+ "14": {
+  "title": "Incinerador",
+  "desc": "Perk exclusivo de Firecat: los objetivos alcanzados por las habilidades del Firecat se prenden fuego brevemente y sufren daño a lo largo del tiempo (50 de salud/seg. en el nivel 1)."
+ },
+ "15": {
+  "title": "Municiones",
+  "desc": "Perk exclusivo de Arsenal: cada uso de habilidad da al Arsenal munición adicional (10 % de la capacidad de munición)."
+ },
+ "16": {
+  "title": "Reunión",
+  "desc": "Perk exclusivo de Dragonfly: infligir daño aumenta la curación del Dragonfly (+10 %), y curar aumenta su daño (+5 %)."
+ },
+ "17": {
+  "title": "Persistencia",
+  "desc": "Aumenta un 30 % la regeneración base de salud."
+ },
+ "18": {
+  "title": "Impulso de combustión",
+  "desc": "Añade +40 de energía de mochila adicional."
+ },
+ "19": {
+  "title": "Cazacabezas",
+  "desc": "Aumenta un 10 % el daño de los disparos a la cabeza."
+ },
+ "20": {
+  "title": "Manos ágiles",
+  "desc": "Reduce un 30 % el tiempo de cambio de arma."
+ },
+ "21": {
+  "title": "Granadero",
+  "desc": "Reduce 2 segundos la recarga de las habilidades de granada."
+ },
+ "22": {
+  "title": "Virus",
+  "desc": "Infliges un 5 % de daño adicional con armas y habilidades de veneno."
+ },
+ "23": {
+  "title": "Servos de flexión rápida",
+  "desc": "Aumenta 3 m la altura de salto."
+ },
+ "24": {
+  "title": "Inyectores de combustible",
+  "desc": "Aumenta un 20 % la velocidad de recarga de energía."
+ },
+ "25": {
+  "title": "Reservas biológicas",
+  "desc": "Reduce 3 segundos la recarga de todas las habilidades de curación."
+ },
+ "26": {
+  "title": "Experto en balística",
+  "desc": "Aumenta un 5 % tu daño de bala."
+ },
+ "27": {
+  "title": "Endurecer",
+  "desc": "Después de recibir daño, la armadura se endurece y reduce un 25 % la siguiente fuente de daño recibido. Endurecer tiene una recarga interna de 7 segundos."
+ },
+ "28": {
+  "title": "Muévete",
+  "desc": "Aumenta un 10 % la velocidad de carrera cuando el arma está enfundada."
+ },
+ "29": {
+  "title": "Genio del hardware",
+  "desc": "Aumenta un 20 % el daño infligido a desplegables, maquinaria y vehículos."
+ },
+ "30": {
+  "title": "Veterano de combate",
+  "desc": "Aumenta un 15 % la velocidad de recarga y de cambio de arma."
+ },
+ "31": {
+  "title": "De vuelta en acción",
+  "desc": "Reduce un 20 % el tiempo de reaparición."
+ },
+ "32": {
+  "title": "Análisis colateral",
+  "desc": "Reduce un 40 % el daño que te infliges a ti mismo."
+ },
+ "33": {
+  "title": "Nanitas de Asalto",
+  "desc": "Perk exclusivo de Asalto: obtienes curación adicional (10 % de la salud máxima) al recoger o usar botiquines. Además, otorga siempre un 5 % de bonificación de velocidad a ti, a los compañeros de escuadrón en un radio de 100 m y a otros aliados en un radio de 8 m."
+ },
+ "34": {
+  "title": "Unidad de sifón",
+  "desc": "Perk exclusivo de Biotech: la Unidad de sifón te cura un 10 % de cualquier daño o curación que inflijas. Además, otorga siempre un 5 % de salud máxima adicional a ti, a los compañeros de escuadrón en un radio de 100 m y a cualquier aliado en un radio de 8 m."
+ },
+ "35": {
+  "title": "Veneno necrótico",
+  "desc": "Perk exclusivo de Recluse: infligir daño de veneno aplica un veneno necrótico que reduce un 10 % el daño infligido por el objetivo."
+ },
+ "36": {
+  "title": "Escudo personal",
+  "desc": "Perk exclusivo de Rhino: al activar una habilidad, el Rhino obtiene brevemente un escudo que absorbe una pequeña cantidad de daño (10 % de la salud máxima)."
+ },
+ "37": {
+  "title": "Amenaza inminente",
+  "desc": "Los enemigos cercanos se vuelven vulnerables y reciben un 10 % más de daño."
+ },
+ "38": {
+  "title": "Revestimiento resistente",
+  "desc": "Por debajo del 35 % de salud, el Dreadnaught regenera automáticamente un 2 % de su salud máxima por segundo. Además, otorga siempre un 5 % de reducción de daño al Dreadnaught, a los compañeros de escuadrón en un radio de 100 m y a cualquier aliado en un radio de 8 m."
+ },
+ "39": {
+  "title": "Supervisor",
+  "desc": "Perk exclusivo de Bastion: todos los desplegables reparables cerca del Bastion obtienen un escudo que reduce un 30 % el daño recibido."
+ },
+ "40": {
+  "title": "Nanitas de reparación",
+  "desc": "Perk exclusivo de Engineer: tus desplegables llevan nanitas autorreparadoras (regeneran un 1 % por segundo). Además, otorga siempre un 5 % de bonificación de energía de mochila a ti, a los compañeros de escuadrón en un radio de 100 m y a otros aliados en un radio de 8 m."
+ },
+ "41": {
+  "title": "Ventilador",
+  "desc": "Tras recibir daño de veneno de una fuente hostil, reduce un 50 % el daño de veneno durante 4 segundos. Tiene una recarga interna de 10 segundos."
+ },
+ "42": {
+  "title": "Extintor",
+  "desc": "Tras recibir daño de fuego de una fuente hostil, reduce un 50 % el daño de fuego durante 4 segundos. Tiene una recarga interna de 10 segundos."
+ },
+ "43": {
+  "title": "Colectores de plasma",
+  "desc": "Reduce un 15 % todo el daño de plasma recibido. Tras recibir daño de plasma, otorga regeneración de energía adicional (40 de energía/seg.) durante 4 segundos. Tiene una recarga interna de 10 segundos."
+ },
+ "44": {
+  "title": "Circuitos de retroalimentación",
+  "desc": "Reduce un 15 % todo el daño de energía recibido. Tras recibir daño de energía, devuelve al atacante un 20 % del daño recibido. Tiene una recarga interna de 10 segundos."
+ },
+ "45": {
+  "title": "Convertidor de Melding",
+  "desc": "Reduce un 15 % todo el daño de Melding recibido. Tras recibir daño de Melding, cura un 5 % de la salud máxima durante 4 segundos. Tiene una recarga interna de 10 segundos."
+ },
+ "46": {
+  "title": "Cráneo grueso",
+  "desc": "Reduce un 20 % todo el daño de disparos a la cabeza recibido."
+ },
+ "47": {
+  "title": "Armadura aislante",
+  "desc": "Reduce un 10 % todo el daño de hielo y fuego recibido."
+ },
+ "48": {
+  "title": "Blindaje magnético",
+  "desc": "Reduce un 10 % todo el daño de plasma y de bala recibido."
+ },
+ "49": {
+  "title": "Servos autolimpiantes",
+  "desc": "Reduce un 50 % todos los efectos de ralentización y su duración."
+ },
+ "50": {
+  "title": "Armadura reactiva",
+  "desc": "Reduce un 25 % el primer golpe de daño recibido. Tiene una recarga interna de 10 segundos."
+ },
+ "51": {
+  "title": "Hielo de SIN",
+  "desc": "Al recibir daño o al ser añadido al SIN enemigo, marca tu ataque en SIN."
+ },
+ "52": {
+  "title": "Paciente frecuente",
+  "desc": "Aumenta un 10 % la curación recibida."
+ },
+ "53": {
+  "title": "Escudos arriba",
+  "desc": "Aumenta un 20 % la salud de todos los escudos."
+ },
+ "54": {
+  "title": "Escudos resonantes",
+  "desc": "Aumenta 2 segundos la duración de todos los efectos de escudo."
+ },
+ "55": {
+  "title": "Potencia de detención",
+  "desc": "Aumenta un 20 % el daño de las armas secundarias escopeta y lanzagranadas y añade un efecto de retroceso."
+ },
+ "56": {
+  "title": "Generadores de escudo mejorados",
+  "desc": "Reduce 2,5 segundos la recarga de las habilidades de escudo."
+ },
+ "57": {
+  "title": "Físico",
+  "desc": "Aumenta un 10 % la velocidad de carga del arma."
+ },
+ "58": {
+  "title": "Operaciones especiales",
+  "desc": "Aumenta la duración de las habilidades de sigilo y reduce 3 segundos la recarga de las habilidades de teletransporte."
+ },
+ "59": {
+  "title": "Entusiasta del plasma",
+  "desc": "Las armas de energía y de plasma infligen un 10 % de daño adicional."
+ },
+ "60": {
+  "title": "Mordida necrótica",
+  "desc": "Aumenta un 10 % el daño infligido a objetivos humanoides."
+ },
+ "61": {
+  "title": "Estampida",
+  "desc": "Correr en sprint ralentiza a los enemigos cercanos. Los objetivos en un radio de 4 m tienen un -50 % de velocidad de movimiento."
+ },
+ "62": {
+  "title": "Servos de giro rápido",
+  "desc": "Aumenta 0,5 m/s la velocidad de carrera y un 5 % la velocidad de sprint."
+ },
+ "63": {
+  "title": "Derribo",
+  "desc": "Aumenta un 20 % el daño del ataque cuerpo a cuerpo y añade una probabilidad de aturdir al objetivo."
+ },
+ "64": {
+  "title": "Fusión biológica",
+  "desc": "Aumenta un 10 % el daño infligido mientras tienes la salud al máximo."
+ },
+ "65": {
+  "title": "Epicentro",
+  "desc": "Aumenta un 15 % el daño de las habilidades PBAE."
+ },
+ "66": {
+  "title": "Aleaciones resistentes",
+  "desc": "Aumenta un 15 % la salud de tus desplegables que no son escudos."
+ },
+ "67": {
+  "title": "Precisión de SIN",
+  "desc": "Los objetivos marcados en SIN son visibles a través de las paredes."
+ },
+ "68": {
+  "title": "Ojo de tigre",
+  "desc": "Reduce 2,5 segundos la recarga de las habilidades de movimiento."
+ },
+ "69": {
+  "title": "Piel gruesa",
+  "desc": "Aumenta un 25 % la salud adicional."
+ },
+ "70": {
+  "title": "Potencia de fuego montada",
+  "desc": "Aumenta un 25 % el daño de tus desplegables."
+ },
+ "71": {
+  "title": "Táctico",
+  "desc": "Otorga un 20 % de probabilidad de reiniciar la recarga de tus habilidades al asestar un disparo a la cabeza. Este efecto puede activarse una vez por minuto."
+ },
+ "72": {
+  "title": "Ladrón de bajas",
+  "desc": "Aumenta un 30 % el daño contra objetivos críticos (por debajo del 50 % de salud)."
+ },
+ "73": {
+  "title": "Armadura sensible",
+  "desc": "Al recibir un impacto, la armadura del battleframe se ajusta automáticamente y reduce un 20 % el daño de ese tipo durante 10 segundos. La armadura sensible tiene una recarga interna de 12 segundos."
+ },
+ "74": {
+  "title": "Venenos catalíticos",
+  "desc": "Los objetivos alcanzados por habilidades de veneno sufren daño adicional como una explosión de veneno retardada (250 de salud en el nivel 1) varios segundos después de la infección."
+ },
+ "75": {
+  "title": "Toxinas potentes",
+  "desc": "Las armas y habilidades que infligen daño de veneno ralentizan un 30 % a los objetivos. Esta ralentización dura 3 segundos."
+ },
+ "76": {
+  "title": "Placas deflectoras",
+  "desc": "Las balas enemigas que te alcanzan tienen un 33 % de probabilidad de rebotar y dañar también a un enemigo cercano."
+ },
+ "77": {
+  "title": "Tiro seguro",
+  "desc": "Infligir daño a un objetivo tiene un 10 % de probabilidad de activar un +50 % de cadencia de disparo durante 3 segundos. El efecto solo puede ocurrir una vez cada 7 segundos."
+ },
+ "78": {
+  "title": "Moldeado de energía",
+  "desc": "Convierte tu ataque cuerpo a cuerpo en una hoja de SIN. La hoja de SIN amplía tu alcance cuerpo a cuerpo, aumenta el daño cuerpo a cuerpo un +50 % y cambia el tipo a daño de energía."
+ },
+ "79": {
+  "title": "Combustión de cadáveres",
+  "desc": "Cuando muere un enemigo, hay un 25 % de probabilidad de que su cadáver estalle en llamas y dañe a los enemigos cercanos."
+ },
+ "80": {
+  "title": "Capacitadores de alto rendimiento",
+  "desc": "Activar tu HKM refresca al instante tus recargas."
+ },
+ "81": {
+  "title": "Totalmente cargado",
+  "desc": "Aumenta un 20 % la capacidad del cargador y la munición total."
+ },
+ "82": {
+  "title": "Médico de combate",
+  "desc": "Reanimar a jugadores incapacitados les restaura la salud completa. Además, aumenta un +20 % la regeneración base de salud de los aliados cercanos."
+ },
+ "83": {
+  "title": "Vigorizar",
+  "desc": "Activar una habilidad vigoriza al usuario y a sus aliados cercanos: aumenta un 15 % la velocidad de movimiento y de ataque."
+ },
+ "84": {
+  "title": "Segundo aliento",
+  "desc": "Matar rápidamente a 5 o más enemigos con la salud crítica (por debajo del 30 %) te cura un 60 % de tu salud máxima."
+ },
+ "85": {
+  "title": "Cazador",
+  "desc": "Golpear repetidamente al mismo objetivo aumenta el daño un +10 % por impacto (máximo +40 %)."
+ },
+ "86": {
+  "title": "Final tóxico",
+  "desc": "Detona una potente bomba de veneno al quedar incapacitado. La nube de veneno inflige 200 de salud/seg. (en el nivel 1) en un radio de 4 m."
+ },
+ "87": {
+  "title": "Oleada de salud",
+  "desc": "Activar una habilidad te cura un 15 % de tu salud máxima durante 10 segundos."
+ },
+ "88": {
+  "title": "Experto en explosivos",
+  "desc": "Aumenta un 25 % todo el daño explosivo infligido por habilidades."
+ },
+ "89": {
+  "title": "Ensamblaje de kinesis rápido",
+  "desc": "Aumenta un 30 % la velocidad de carga de los módulos de HKM."
+ },
+ "90": {
+  "title": "Proyectiles de conmoción",
+  "desc": "Los disparos a la cabeza reducen la velocidad de movimiento y de ataque del enemigo al 25 % de lo normal. Además, los disparos a la cabeza tienen un 25 % de probabilidad de aturdir al objetivo."
+ },
+ "91": {
+  "title": "Oleada de hiperkinesis",
+  "desc": "Al activar el HKM, obtienes un +130 % de velocidad y un +50 % de bonificación defensiva."
+ },
+ "92": {
+  "title": "Fervor",
+  "desc": "Sufrir daño hace que los sistemas ofensivos de tu battleframe se sobrecarguen, acumulando hasta un +25 % de daño adicional."
+ },
+ "93": {
+  "title": "Rayos en arco",
+  "desc": "Las armas de energía encadenan el daño del arma a enemigos cercanos: cada arco inflige un 10 % del daño del arma."
+ },
+ "94": {
+  "title": "Héroe",
+  "desc": "Cuando la salud llega a cero, quedas inmune al daño durante 5 segundos. Héroe tiene una recarga interna de 15 minutos."
+ },
+ "95": {
+  "title": "Autorreparación",
+  "desc": "Duplica la regeneración de salud fuera de combate. Además, si recibes más del 40 % de tu vida en una sola instancia de daño, se aplica la misma bonificación de regeneración."
+ },
+ "96": {
+  "title": "Búfer de llamas",
+  "desc": "Activar habilidades crea un escudo de fuego que quema a los enemigos cercanos (50 de salud/seg. en el nivel 1). Tras varios segundos, el búfer explota y daña a los enemigos cercanos (200 de salud en el nivel 1). Usa el radio de Immolate si está equipado."
+ },
+ "97": {
+  "title": "Púas de energía",
+  "desc": "Activar una habilidad despliega una trampa de púas de energía en tu posición. Los enemigos en la trampa quedan ralentizados (-60 % de velocidad de movimiento) y sufren daño a lo largo del tiempo (100 de salud/seg. en el nivel 1)."
+ },
+ "98": {
+  "title": "Lecciones de anatomía",
+  "desc": "Al infligir daño con tu arma, hay un 10 % de probabilidad de entrar en estado crítico durante 5 segundos, aumentando un +50 % el daño del arma."
+ },
+ "99": {
+  "title": "Repulsor desplegable",
+  "desc": "Aplica una unidad de repulsor a todos tus desplegables. La unidad de repulsor detecta enemigos cercanos y los empuja."
+ },
+ "100": {
+  "title": "Agilidad",
+  "desc": "Reduce un segundo la recarga de tus granadas y habilidades de granada, y mejora un 10 % la velocidad de recarga de tu arma."
+ },
+ "101": {
+  "title": "Tramposo",
+  "desc": "Si recibes daño con menos del 50 % de tu salud máxima, desapareces en una nube de murciélagos y te vuelves invisible durante cinco segundos. (Los efectos de sigilo terminan si atacas.) Este efecto no puede ocurrir más de una vez cada 120 segundos."
+ },
+ "102": {
+  "title": "Melding caótico",
+  "desc": "Aumenta un 10 % el daño de Melding infligido, pero aumenta un 20 % el daño recibido de Melding y de los Chosen."
+ },
+ "103": {
+  "title": "Corrupción de Melding",
+  "desc": "Debilita a los objetivos alcanzados por daño de Melding, haciendo que reciban un 10 % más de daño de todas las fuentes durante 5 segundos."
+ },
+ "104": {
+  "title": "Cazador de Chosen",
+  "desc": "Aumenta un 10 % el daño infligido a objetivos Chosen."
+ }
+}

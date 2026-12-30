@@ -434,6 +434,7 @@ function openHelp() {
       <div class="help-head"><span>${t('help.title')}</span><button class="cp-close" type="button" aria-label="${t('help.close')}">×</button></div>
       <ol class="help-list">${items}</ol>
       <div class="help-foot">${t('help.foot')}</div>
+      <div class="help-copy">© 2026 Wrexan</div>
     </div>`;
   helpModal.hidden = false;
   helpModal.querySelector('.cp-close')!.addEventListener('click', closeHelp);

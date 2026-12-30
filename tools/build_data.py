@@ -8,13 +8,11 @@ Sources:
   * tools/source/slots_final.json — mapping of the 105 SWF grid slots to wiki
     perks (icon matching + the 16 named symbol classes of the SWF).
   * tools/source/slots_pos.json — icon centres (px) inside the grid sprite `t`.
-  * tools/ru_texts.py / tools/uk_texts.py — Russian and Ukrainian perk texts.
+  * tools/*_texts.py — perk texts per language (ru, uk, de, es, it).
 
 Outputs:
   * src/data/perks.json        — structural data (no text)
-  * src/i18n/perks/en.json     — English perk texts (from the wiki)
-  * src/i18n/perks/ru.json     — Russian perk texts
-  * src/i18n/perks/uk.json     — Ukrainian perk texts
+  * src/i18n/perks/<lang>.json — perk texts (en from the wiki, the rest translated)
 """
 import json
 import os
@@ -23,6 +21,9 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+from de_texts import DE  # noqa: E402
+from es_texts import ES  # noqa: E402
+from it_texts import IT  # noqa: E402
 from ru_texts import RU  # noqa: E402
 from uk_texts import UK  # noqa: E402
 
@@ -74,7 +75,8 @@ def main() -> int:
     assert len(slots) == 105, len(slots)
 
     perks = []
-    texts = {"en": {}, "ru": {}, "uk": {}}
+    texts = {"en": {}, "ru": {}, "uk": {}, "de": {}, "es": {}, "it": {}}
+    translated = (("ru", RU), ("uk", UK), ("de", DE), ("es", ES), ("it", IT))
 
     for i, slot in enumerate(slots):
         name = slot["pick"]
@@ -107,12 +109,10 @@ def main() -> int:
             "excl": excl,
         })
 
-        en_desc = clean(page.get("Desc", ""))
-        ru_title, ru_desc = RU[i]
-        uk_title, uk_desc = UK[i]
-        texts["en"][str(i)] = {"title": name, "desc": en_desc}
-        texts["ru"][str(i)] = {"title": ru_title, "desc": ru_desc}
-        texts["uk"][str(i)] = {"title": uk_title, "desc": uk_desc}
+        texts["en"][str(i)] = {"title": name, "desc": clean(page.get("Desc", ""))}
+        for lang, table in translated:
+            title, desc = table[i]
+            texts[lang][str(i)] = {"title": title, "desc": desc}
 
     # Sanity check: the exclusive basic slots (perksAExcl in the SWF) must be
     # exactly the perks with excl > 0 in the basic section.

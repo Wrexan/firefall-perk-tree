@@ -1,0 +1,422 @@
+{
+ "0": {
+  "title": "Micro-Melding-Repulsor",
+  "desc": "Reduziert erlittenen Schaden von Melding-Schadensarten um 15 %."
+ },
+ "1": {
+  "title": "Antifrost-Nanogel",
+  "desc": "Reduziert erlittenen Eisschaden um 15 %."
+ },
+ "2": {
+  "title": "Neutralisator",
+  "desc": "Reduziert erlittenen Schaden von Gift-Schadensarten um 15 %."
+ },
+ "3": {
+  "title": "Glühpanzerung",
+  "desc": "Reduziert erlittenen Schaden von Feuer- und Explosions-Schadensarten um 15 %."
+ },
+ "4": {
+  "title": "Energiepanzerung",
+  "desc": "Reduziert erlittenen Schaden der Energie-Schadensart um 15 %."
+ },
+ "5": {
+  "title": "Kinetische Absorption",
+  "desc": "Reduziert erlittenen Schaden von kinetischen Schadensarten um 15 %. Kinetischer Schaden entsteht durch Nahkampf, Kugeln und Sprengstoffe."
+ },
+ "6": {
+  "title": "Sprinter",
+  "desc": "Erhöht die Sprintgeschwindigkeit um weitere 5 %."
+ },
+ "7": {
+  "title": "Prototyp-Kolben",
+  "desc": "Erhöht die Grundbewegungsgeschwindigkeit um +0,5 Meter pro Sekunde."
+ },
+ "8": {
+  "title": "Flinke Hände",
+  "desc": "Erhöht die Nachladegeschwindigkeit um 10 %."
+ },
+ "9": {
+  "title": "Recon-Naniten",
+  "desc": "Exklusiver Perk des Recon: Gewährt nach einem Kill oder Assist einen kurzen Gesundheitsschub (10 % der maximalen Gesundheit). Gewährt zusätzlich dauerhaft 5 % Schadensbonus für dich, alle Kameraden im Umkreis von 100 m und andere Verbündete im Umkreis von 8 m."
+ },
+ "10": {
+  "title": "Hinterhalt",
+  "desc": "Exklusiver Perk des Nighthawk: Solange der Nighthawk nicht von gegnerischem SIN erfasst ist, verursacht der nächste Schuss +30 % zusätzlichen Schaden. Hinterhalt hat eine interne Abklingzeit von 10 Sekunden."
+ },
+ "11": {
+  "title": "Zusatztanks",
+  "desc": "Exklusiver Perk des Tigerclaw: Gewährt dem Tigerclaw zusätzliche Energieregeneration (40 Energie/Sek.), wann immer eine Fähigkeit eingesetzt wird."
+ },
+ "12": {
+  "title": "Leiter",
+  "desc": "Jeder Treffer des Charge Rifle gewährt einen Stapel Leiter. Bei drei Stapeln wird der nächste Schuss oder die nächste Fähigkeit verstärkt, erhält zusätzliche Effekte und verbraucht alle Stapel."
+ },
+ "13": {
+  "title": "Dynamisches Relais",
+  "desc": "Exklusiver Perk des Electron: Schadensverursachung erhöht die Stärke der Schilde des Electron (+10 %), und das Anwenden von Schilden erhöht die Feuerrate des Electron (+10 %)."
+ },
+ "14": {
+  "title": "Einäscherer",
+  "desc": "Exklusiver Perk des Firecat: Ziele, die von Fähigkeiten des Firecat getroffen werden, fangen kurz Feuer und erleiden Schaden über Zeit (50 TP/Sek. auf Stufe 1)."
+ },
+ "15": {
+  "title": "Munitionsvorrat",
+  "desc": "Exklusiver Perk des Arsenal: Jede Fähigkeitsnutzung versorgt den Arsenal mit zusätzlicher Munition (10 % der Munitionskapazität)."
+ },
+ "16": {
+  "title": "Sammelruf",
+  "desc": "Exklusiver Perk des Dragonfly: Schadensverursachung erhöht die Heilungsleistung des Dragonfly (+10 %), und Heilen erhöht die Schadensleistung des Dragonfly (+5 %)."
+ },
+ "17": {
+  "title": "Beständigkeit",
+  "desc": "Erhöht die Grundregeneration der Gesundheit um 30 %."
+ },
+ "18": {
+  "title": "Verbrennungsschub",
+  "desc": "Fügt zusätzliche +40 Rucksackenergie hinzu."
+ },
+ "19": {
+  "title": "Kopfjäger",
+  "desc": "Erhöht den Kopftrefferschaden um 10 %."
+ },
+ "20": {
+  "title": "Schnelle Hände",
+  "desc": "Reduziert die Waffenwechselzeit um 30 %."
+ },
+ "21": {
+  "title": "Grenadier",
+  "desc": "Reduziert die Abklingzeit von Granatenfähigkeiten um 2 Sekunden."
+ },
+ "22": {
+  "title": "Virus",
+  "desc": "Du verursachst mit Giftwaffen und -fähigkeiten 5 % zusätzlichen Schaden."
+ },
+ "23": {
+  "title": "Schnellfedernde Servos",
+  "desc": "Erhöht die Sprunghöhe um 3 m."
+ },
+ "24": {
+  "title": "Kraftstoffinjektoren",
+  "desc": "Erhöht die Energieaufladerate um 20 %."
+ },
+ "25": {
+  "title": "Bio-Reserven",
+  "desc": "Reduziert die Abklingzeit aller Heilfähigkeiten um 3 Sekunden."
+ },
+ "26": {
+  "title": "Ballistikexperte",
+  "desc": "Erhöht deinen Kugelschaden um 5 %."
+ },
+ "27": {
+  "title": "Härten",
+  "desc": "Nach erlittenem Schaden härtet die Panzerung und reduziert die nächste Schadensquelle um 25 %. Härten hat eine interne Abklingzeit von 7 Sekunden."
+ },
+ "28": {
+  "title": "Komm in Gang",
+  "desc": "Erhöht die Laufgeschwindigkeit um 10 %, wenn die Waffe geholstert ist."
+ },
+ "29": {
+  "title": "Hardware-Genie",
+  "desc": "Erhöht den Schaden gegen Deployables, Maschinen und Fahrzeuge um 20 %."
+ },
+ "30": {
+  "title": "Kampfveteran",
+  "desc": "Erhöht Nachlade- und Waffenwechselgeschwindigkeit um 15 %."
+ },
+ "31": {
+  "title": "Zurück im Einsatz",
+  "desc": "Reduziert die Wiederbelebungszeit um 20 %."
+ },
+ "32": {
+  "title": "Kollateralanalyse",
+  "desc": "Reduziert den Schaden, den du dir selbst zufügst, um 40 %."
+ },
+ "33": {
+  "title": "Assault-Naniten",
+  "desc": "Exklusiver Perk des Assault: Gewährt zusätzliche Heilung (10 % der maximalen Gesundheit) beim Aufnehmen oder Benutzen von Medipacks. Gewährt zusätzlich dauerhaft 5 % Geschwindigkeitsbonus für dich, alle Kameraden im Umkreis von 100 m und andere Verbündete im Umkreis von 8 m."
+ },
+ "34": {
+  "title": "Absaugmodul",
+  "desc": "Exklusiver Perk der Biotech: Das Absaugmodul heilt dich um 10 % des von dir verursachten Schadens oder deiner Heilung. Gewährt zusätzlich dauerhaft 5 % maximale Gesundheit für dich, alle Kameraden im Umkreis von 100 m und alle Verbündeten im Umkreis von 8 m."
+ },
+ "35": {
+  "title": "Nekrotisches Gift",
+  "desc": "Exklusiver Perk der Recluse: Giftiger Schaden wendet ein nekrotisches Gift an, das die Schadensleistung des Ziels um 10 % reduziert."
+ },
+ "36": {
+  "title": "Persönlicher Schild",
+  "desc": "Exklusiver Perk des Rhino: Beim Aktivieren einer Fähigkeit wird der Rhino kurzzeitig geschildet und absorbiert eine kleine Schadensmenge (10 % der maximalen Gesundheit)."
+ },
+ "37": {
+  "title": "Unmittelbare Gefahr",
+  "desc": "Gegner in der Nähe werden verwundbar und erleiden 10 % mehr Schaden."
+ },
+ "38": {
+  "title": "Widerstandsfähige Panzerung",
+  "desc": "Unter 35 % Gesundheit regeneriert der Dreadnaught automatisch 2 % seiner maximalen Gesundheit pro Sekunde. Gewährt zusätzlich dauerhaft 5 % Schadensreduktion für den Dreadnaught, alle Kameraden im Umkreis von 100 m und alle Verbündeten im Umkreis von 8 m."
+ },
+ "39": {
+  "title": "Aufseher",
+  "desc": "Exklusiver Perk des Bastion: Alle reparierbaren Deployables in der Nähe des Bastion werden geschildet und erleiden 30 % weniger Schaden."
+ },
+ "40": {
+  "title": "Reparatur-Naniten",
+  "desc": "Exklusiver Perk des Engineer: Deine Deployables sind mit selbstreparierenden Naniten ausgestattet (1 % Regeneration pro Sekunde). Gewährt zusätzlich dauerhaft 5 % Rucksackenergiebonus für dich, alle Kameraden im Umkreis von 100 m und andere Verbündete im Umkreis von 8 m."
+ },
+ "41": {
+  "title": "Belüfter",
+  "desc": "Nach erlittenem Giftschaden durch eine feindliche Quelle wird Giftschaden 4 Sekunden lang um 50 % reduziert. Dies hat eine interne Abklingzeit von 10 Sekunden."
+ },
+ "42": {
+  "title": "Feuerlöscher",
+  "desc": "Nach erlittenem Feuerschaden durch eine feindliche Quelle wird Feuerschaden 4 Sekunden lang um 50 % reduziert. Dies hat eine interne Abklingzeit von 10 Sekunden."
+ },
+ "43": {
+  "title": "Plasmakollektoren",
+  "desc": "Reduziert erlittenen Plasmashaden um 15 %. Nach erlittenem Plasmashaden wird 4 Sekunden lang zusätzliche Energieregeneration gewährt (40 Energie/Sek.). Dies hat eine interne Abklingzeit von 10 Sekunden."
+ },
+ "44": {
+  "title": "Rückkopplungsschaltkreise",
+  "desc": "Reduziert erlittenen Energieschaden um 15 %. Nach erlittenem Energieschaden werden 20 % des erlittenen Schadens an den Angreifer zurückgegeben. Dies hat eine interne Abklingzeit von 10 Sekunden."
+ },
+ "45": {
+  "title": "Melding-Konverter",
+  "desc": "Reduziert erlittenen Meldingschaden um 15 %. Nach erlittenem Meldingschaden werden über 4 Sekunden 5 % der maximalen Gesundheit geheilt. Dies hat eine interne Abklingzeit von 10 Sekunden."
+ },
+ "46": {
+  "title": "Dicker Schädel",
+  "desc": "Reduziert erlittenen Kopftrefferschaden um 20 %."
+ },
+ "47": {
+  "title": "Isolierte Panzerung",
+  "desc": "Reduziert erlittenen Eis- und Feuerschaden um 10 %."
+ },
+ "48": {
+  "title": "Magnetabschirmung",
+  "desc": "Reduziert erlittenen Plasma- und Kugelschaden um 10 %."
+ },
+ "49": {
+  "title": "Selbstreinigende Servos",
+  "desc": "Reduziert alle Verlangsamungseffekte und deren Dauer um 50 %."
+ },
+ "50": {
+  "title": "Reaktive Panzerung",
+  "desc": "Reduziert den ersten erlittenen Treffer um 25 %. Dies hat eine interne Abklingzeit von 10 Sekunden."
+ },
+ "51": {
+  "title": "SIN-EIS",
+  "desc": "Wenn du Schaden erleidest oder in gegnerisches SIN aufgenommen wirst, wird dein Angriff in SIN markiert."
+ },
+ "52": {
+  "title": "Häufiger Patient",
+  "desc": "Erhöht erhaltene Heilung um 10 %."
+ },
+ "53": {
+  "title": "Schilde hoch",
+  "desc": "Erhöht die Gesundheit aller Schilde um 20 %."
+ },
+ "54": {
+  "title": "Resonierende Schilde",
+  "desc": "Erhöht die Dauer aller Schildeffekte um 2 Sekunden."
+ },
+ "55": {
+  "title": "Stoppkraft",
+  "desc": "Erhöht den Schaden der Sekundärwaffen Schrotflinte und Granatwerfer um 20 % und fügt einen Rückstoßeffekt hinzu."
+ },
+ "56": {
+  "title": "Verstärkte Schildgeneratoren",
+  "desc": "Reduziert die Abklingzeit von Schildfähigkeiten um 2,5 Sekunden."
+ },
+ "57": {
+  "title": "Physiker",
+  "desc": "Erhöht die Aufladegeschwindigkeit der Waffe um 10 %."
+ },
+ "58": {
+  "title": "Spez.-Ops",
+  "desc": "Erhöht die Dauer von Tarnfähigkeiten und reduziert die Abklingzeit von Teleportfähigkeiten um 3 Sekunden."
+ },
+ "59": {
+  "title": "Plasma-Enthusiast",
+  "desc": "Energie- und Plasmawaffen verursachen 10 % zusätzlichen Schaden."
+ },
+ "60": {
+  "title": "Nekrotischer Biss",
+  "desc": "Erhöht den Schaden gegen humanoide Ziele um 10 %."
+ },
+ "61": {
+  "title": "Stampede",
+  "desc": "Sprinten verlangsamt Gegner in der Nähe. Ziele im Umkreis von 4 m haben -50 % Bewegungsgeschwindigkeit."
+ },
+ "62": {
+  "title": "Schnelldreh-Servos",
+  "desc": "Erhöht die Laufgeschwindigkeit um 0,5 m/s und die Sprintgeschwindigkeit um 5 %."
+ },
+ "63": {
+  "title": "K.o.-Schlag",
+  "desc": "Erhöht den Schaden von Nahkampfangriffen um 20 % und fügt eine Chance hinzu, das Ziel zu betäuben."
+ },
+ "64": {
+  "title": "Bio-Verschmelzung",
+  "desc": "Erhöht den verursachten Schaden um 10 %, solange die Gesundheit voll ist."
+ },
+ "65": {
+  "title": "Epizentrum",
+  "desc": "Erhöht den Schaden von PBAE-Fähigkeiten um 15 %."
+ },
+ "66": {
+  "title": "Widerstandsfähige Legierungen",
+  "desc": "Erhöht die Gesundheit deiner Deployables ohne Schild um 15 %."
+ },
+ "67": {
+  "title": "SIN-Präzision",
+  "desc": "In SIN erfasste Ziele sind durch Wände hindurch sichtbar."
+ },
+ "68": {
+  "title": "Auge des Tigers",
+  "desc": "Reduziert die Abklingzeit von Bewegungsfähigkeiten um 2,5 Sekunden."
+ },
+ "69": {
+  "title": "Dicke Haut",
+  "desc": "Erhöht die Bonusgesundheit um 25 %."
+ },
+ "70": {
+  "title": "Montierte Feuerkraft",
+  "desc": "Erhöht den Schaden deiner Deployables um 25 %."
+ },
+ "71": {
+  "title": "Taktiker",
+  "desc": "Gewährt eine 20-prozentige Chance, deine Fähigkeits-Abklingzeiten bei einem Kopftreffer zurückzusetzen. Dieser Effekt kann einmal pro Minute auslösen."
+ },
+ "72": {
+  "title": "Kill-Dieb",
+  "desc": "Erhöht den Schaden gegen kritische Ziele (unter 50 % Gesundheit) um 30 %."
+ },
+ "73": {
+  "title": "Intelligente Panzerung",
+  "desc": "Bei einem Treffer passt sich die Battleframe-Panzerung automatisch an und reduziert den Schaden dieser Schadensart 10 Sekunden lang um 20 %. Intelligente Panzerung hat eine interne Abklingzeit von 12 Sekunden."
+ },
+ "74": {
+  "title": "Katalytische Gifte",
+  "desc": "Ziele, die von Giftfähigkeiten getroffen werden, erleiden mehrere Sekunden nach der Infektion zusätzlichen Schaden als verzögerte Giftexplosion (250 TP auf Stufe 1)."
+ },
+ "75": {
+  "title": "Starke Toxine",
+  "desc": "Waffen und Fähigkeiten, die Giftschaden verursachen, verlangsamen Ziele um 30 %. Diese Bewegungsverlangsamung hält 3 Sekunden an."
+ },
+ "76": {
+  "title": "Ablenkungsplatten",
+  "desc": "Feindliche Kugeln, die dich treffen, haben eine 33-prozentige Chance abzuprallen und auch einen Gegner in der Nähe zu verletzen."
+ },
+ "77": {
+  "title": "Sicherer Schuss",
+  "desc": "Schadensverursachung am Ziel hat eine 10-prozentige Chance, 3 Sekunden lang einen +50-prozentigen Feuerratenschub auszulösen. Der Effekt kann nur einmal alle 7 Sekunden auftreten."
+ },
+ "78": {
+  "title": "Energieformung",
+  "desc": "Verwandelt deinen Nahkampfangriff in eine SIN-Klinge. Die SIN-Klinge erhöht deine Nahkampfreichweite, erhöht den Nahkampfschaden um +50 % und ändert die Nahkampfart in Energieschaden."
+ },
+ "79": {
+  "title": "Leichenverbrennung",
+  "desc": "Wenn ein Gegner getötet wird, besteht eine 25-prozentige Chance, dass seine Leiche in Flammen aufgeht und Gegner in der Nähe verletzt."
+ },
+ "80": {
+  "title": "Hochleistungskondensatoren",
+  "desc": "Das Aktivieren deines HKM frischt deine Abklingzeiten sofort auf."
+ },
+ "81": {
+  "title": "Vollgeladen",
+  "desc": "Erhöht Magazin- und Gesamtmunitionskapazität um 20 %."
+ },
+ "82": {
+  "title": "Kampfmediziner",
+  "desc": "Das Wiederbeleben kampfunfähiger Spieler stellt deren volle Gesundheit wieder her. Erhöht zusätzlich die Grundregeneration der Gesundheit naher Verbündeter um +20 %."
+ },
+ "83": {
+  "title": "Stärkung",
+  "desc": "Das Aktivieren einer Fähigkeit stärkt dich und deine nahen Verbündeten: Bewegungs- und Angriffsgeschwindigkeit steigen um 15 %."
+ },
+ "84": {
+  "title": "Zweiter Wind",
+  "desc": "Wenn du bei kritischer Gesundheit (unter 30 %) schnell 5 oder mehr Gegner tötest, wirst du um 60 % deiner maximalen Gesundheit geheilt."
+ },
+ "85": {
+  "title": "Jäger",
+  "desc": "Wiederholte Treffer auf dasselbe Ziel erhöhen den Schaden um +10 % pro Treffer (maximal +40 %)."
+ },
+ "86": {
+  "title": "Toxisches Finale",
+  "desc": "Detoniert bei Kampfunfähigkeit eine starke Giftbombe. Die Giftwolke verursacht 200 TP/Sek. (auf Stufe 1) im Umkreis von 4 m."
+ },
+ "87": {
+  "title": "Gesundheitsschub",
+  "desc": "Das Aktivieren einer Fähigkeit heilt dich über 10 Sekunden um 15 % deiner maximalen Gesundheit."
+ },
+ "88": {
+  "title": "Sprengstoffexperte",
+  "desc": "Erhöht den gesamten Explosionsschaden von Fähigkeiten um 25 %."
+ },
+ "89": {
+  "title": "Schneller Kinesisaufbau",
+  "desc": "Erhöht die Laderate von HKM-Modulen um 30 %."
+ },
+ "90": {
+  "title": "Gehirnerschütterungsgranaten",
+  "desc": "Kopftreffer reduzieren die Bewegungs- und Angriffsgeschwindigkeit von Gegnern auf 25 % des Normalwerts. Zusätzlich haben Kopftreffer eine 25-prozentige Chance, Ziele zu betäuben."
+ },
+ "91": {
+  "title": "Hyperkinesis-Schub",
+  "desc": "Bei Aktivierung des HKM erhältst du +130 % Geschwindigkeit und +50 % Verteidigungsbonus."
+ },
+ "92": {
+  "title": "Verbissen",
+  "desc": "Erlittener Schaden versetzt die Offensivsysteme deines Battleframes in den Überlauf und stapelt bis zu +25 % Bonusschaden."
+ },
+ "93": {
+  "title": "Lichtbogenblitze",
+  "desc": "Energiewaffen leiten ihren Waffenschaden auf nahe Gegner weiter – jeder Lichtbogen verursacht 10 % des Waffenschadens."
+ },
+ "94": {
+  "title": "Held",
+  "desc": "Wenn die Gesundheit Null erreicht, wirst du 5 Sekunden lang immun gegen Schaden. Held hat eine interne Abklingzeit von 15 Minuten."
+ },
+ "95": {
+  "title": "Autoreparatur",
+  "desc": "Verdoppelt die Gesundheitsregeneration außerhalb des Kampfes. Wenn du in einer einzelnen Schadensinstanz mehr als 40 % deines Lebens verlierst, wird derselbe Regenerationsbonus angewendet."
+ },
+ "96": {
+  "title": "Flammenpuffer",
+  "desc": "Das Aktivieren von Fähigkeiten erzeugt einen Feuerschild, der Gegner in der Nähe verbrennt (50 TP/Sek. auf Stufe 1). Nach einigen Sekunden explodiert der Puffer und verletzt Gegner in der Nähe (200 TP auf Stufe 1). Nutzt den Radius von Immolate, falls ausgerüstet."
+ },
+ "97": {
+  "title": "Energiespitzen",
+  "desc": "Das Aktivieren einer Fähigkeit setzt eine Energiespitzen-Falle an deiner Position ab. Gegner in der Falle werden verlangsamt (-60 % Bewegungsgeschwindigkeit) und erleiden Schaden über Zeit (100 TP/Sek. auf Stufe 1)."
+ },
+ "98": {
+  "title": "Anatomiestunden",
+  "desc": "Wenn du mit deiner Waffe Schaden verursachst, besteht eine 10-prozentige Chance, 5 Sekunden lang in einen kritischen Zustand zu geraten, der den Waffenschaden um +50 % erhöht."
+ },
+ "99": {
+  "title": "Deployable-Repulsor",
+  "desc": "Statte alle deine Deployables mit einer Repulsoreinheit aus. Die Repulsoreinheit erkennt Gegner in unmittelbarer Nähe und stößt sie zurück."
+ },
+ "100": {
+  "title": "Wendigkeit",
+  "desc": "Reduziert die Abklingzeit deiner Granaten-Gegenstände und -Fähigkeiten um eine Sekunde und verbessert deine Waffennachladegeschwindigkeit um 10 %."
+ },
+ "101": {
+  "title": "Trickster",
+  "desc": "Wenn du unter 50 % deiner maximalen Gesundheit Schaden erleidest, verschwindest du in einer Fledermauswolke und wirst fünf Sekunden lang unsichtbar. (Tarneffekte enden, wenn du angreifst.) Dieser Effekt kann höchstens einmal alle 120 Sekunden auftreten."
+ },
+ "102": {
+  "title": "Chaotisches Melding",
+  "desc": "Erhöht den verursachten Meldingschaden um 10 %, aber erhöht erlittenen Schaden durch Melding und Chosen um 20 %."
+ },
+ "103": {
+  "title": "Melding-Verderbnis",
+  "desc": "Schwächt Ziele, die von Meldingschaden getroffen werden: Sie erleiden 5 Sekunden lang 10 % mehr Schaden aus allen Quellen."
+ },
+ "104": {
+  "title": "Chosen-Jäger",
+  "desc": "Erhöht den Schaden gegen Chosen-Ziele um 10 %."
+ }
+}

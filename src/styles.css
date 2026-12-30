@@ -1035,6 +1035,13 @@ body {
   font-size: 10.5px;
 }
 
+.help-copy {
+  margin-top: 4px;
+  color: #475d6c;
+  font-size: 10px;
+  letter-spacing: 0.6px;
+}
+
 /* ---------------------------------------------------------------- toast */
 
 .toast {
